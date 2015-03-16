@@ -1,6 +1,8 @@
-The package works out of box with default settings if you are using [Bootstrap](http://getbootstrap.com/)
+[Bootstrap]:http://getbootstrap.com/
+The package works out of box with default settings if you are using [Bootstrap][]
 
-You can personalize some options modifying the `config/jsvalidation.php` file
+When the `JsValidator` is rendered withud specify `selector`or `view`, this values are loaded from package config. 
+You can customize some options modifying the `config/jsvalidation.php` file
 
 ```php
     /**
@@ -14,3 +16,13 @@ You can personalize some options modifying the `config/jsvalidation.php` file
      */
     'form_selector' => 'form',
 ```
+### view parameter
+
+The `view` parameter specifies the view that will be loaded by default when the validator is rendered. This view is responsive to generate 
+ the javascript needed to validate the form. By default, [Bootstrap][] compatible view is provided. You can can customize this view or create new one.
+ 
+### form_selector parameter
+
+The `form_selector` parameter specifies the default jQuery selector used to find the form element to validate. By default, *form* is selected, so
+the validations will be applied to all forms present in HTML page
+ 

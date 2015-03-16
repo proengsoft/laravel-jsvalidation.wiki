@@ -1,1 +1,16 @@
-Welcome to the laravel-jsvalidation wiki!
+## About
+
+This package allows to reuse your Laravel [Validation Rules][], [Messages][], [FormRequest][] and [Validators][] to validate forms via Javascript transparently. You can validate forms automatically
+ referencing it to your defined validations. The messages are loaded from your validators and translated according your Localization preferences.
+  
+The Javascript validations are made using [JQueryValidation][], that is compiled into javascript in the package. 
+
+
+### Feature overview
+
+- Automatic creation of javascript validation based on your [Validation Rules][], [Messages][], [FormRequest][] and [Validators][].
+- All Laravel validations supported (except remotes)
+- Uhe package uses bundled [Jquery Validation Plugin](http://jqueryvalidation.org/)  
+- Unobtrusive integration, you can use independently of Laravel Form Builder. and no Javascript coding required.
+- Uses Laravel Localization to translate messages.
+- Can be configured in controllers or views.

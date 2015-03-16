@@ -1,7 +1,7 @@
 [Bootstrap]:http://getbootstrap.com/
 The package works out of box with default settings if you are using [Bootstrap][]
 
-When the `JsValidator` is rendered without specify `selector`or `view`, this values are loaded from package config. 
+When the `JsValidator` is rendered without specify *selector* or *view*, this values are loaded from package config. 
 You can customize some options modifying the `config/jsvalidation.php` file
 
 ```php

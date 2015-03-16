@@ -11,3 +11,8 @@
 - [Validating Forms](https://github.com/proengsoft/laravel-jsvalidation/wiki/Validating-Forms)
   - [Controller Validation](https://github.com/proengsoft/laravel-jsvalidation/wiki/Controller-Validation)
   - [FormRequest Validation](https://github.com/proengsoft/laravel-jsvalidation/wiki/FormRequest-Validation)
+- [Testing](https://github.com/proengsoft/laravel-jsvalidation/wiki/Testing)
+- [Contributing] (https://github.com/proengsoft/laravel-jsvalidation/blob/master/CONTRIBUTING.md)
+- [Security] (https://github.com/proengsoft/laravel-jsvalidation/wiki/Security)
+- [Credits] (https://github.com/proengsoft/laravel-jsvalidation/wiki/Credits)
+- [License] (https://github.com/proengsoft/laravel-jsvalidation/blob/master/LICENSE.md)

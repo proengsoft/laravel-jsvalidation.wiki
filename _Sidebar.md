@@ -4,6 +4,7 @@
 - [Installation](https://github.com/proengsoft/laravel-jsvalidation/wiki/Installation)
 - [Configuration](https://github.com/proengsoft/laravel-jsvalidation/wiki/Configuration)
   - [Settings](https://github.com/proengsoft/laravel-jsvalidation/wiki/Settings)
+  - [Javascript Rendering](https://github.com/proengsoft/laravel-jsvalidation/wiki/Javascript-Rendering)
   - [Dependencies](https://github.com/proengsoft/laravel-jsvalidation/wiki/Dependencies)
 - [Basic Usage](https://github.com/proengsoft/laravel-jsvalidation/wiki/Basic-Usage)
   - [Basic Example](https://github.com/proengsoft/laravel-jsvalidation/wiki/Basic-Example)

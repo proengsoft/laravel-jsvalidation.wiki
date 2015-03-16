@@ -6,7 +6,7 @@ are bundled in the provided `public/vendor/jsvalidation/js/jsvalidation.js` file
 
 To use this package you muts include jQuery and *AFTER* the provided `public/vendor/jsvalidation/js/jsvalidation.js` script
 
-```htnl
+```html
 <html>
     .....
     <body>
@@ -20,3 +20,4 @@ To use this package you muts include jQuery and *AFTER* the provided `public/ven
      <script type="text/javascript" src="{{ asset('vendor/jsvalidation/js/jsvalidation.js')}}"></script>
     </body>
 </html>
+```

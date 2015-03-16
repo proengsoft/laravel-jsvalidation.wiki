@@ -25,7 +25,7 @@ The Javascript validations are made using [JQueryValidation][], that is compiled
 All Laravel validations rules ar supported with this exceptions:
 
 ##### Exist
-Th `Exist` rule always return true due remote validations are not yet implemmented.
+The `Exist` rule always return true due remote validations are not yet implemmented.
 
 ##### Active URL
 The `Active URL` rule only checks if URL is valid, not check if URL is active. This is because client has network visibility

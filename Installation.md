@@ -1,3 +1,4 @@
+You can install this package via composer. 
 Require `proengsoft/laravel-jsvalidation` in composer.json and run `composer update`.
 
     {

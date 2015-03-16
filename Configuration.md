@@ -15,6 +15,6 @@ After assets published, they will be copied to your public folder.
 ```
 
 The package works out of box with default settings if you are using [Bootstrap][]. If you are not using Bootstrap you can
-modify the package [Settings](Settings) and [customize Javascript View] to adapt to your HTML layout. 
+modify the package [Settings](Settings) and [customize Javascript View](Javascript-Rendering) to adapt to your HTML layout. 
 
  

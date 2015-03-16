@@ -1,4 +1,4 @@
 # Table of Contents
 
-- [About](https://github.com/proengsoft/laravel-jsvalidation/wiki/About)
+- [About](https://github.com/proengsoft/laravel-jsvalidation/wiki/Home)
 - [Installation](https://github.com/proengsoft/laravel-jsvalidation/wiki/Installation)

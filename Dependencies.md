@@ -1,7 +1,7 @@
 [JQueryValidation]: http://jqueryvalidation.org/
 [php.js]: http://phpjs.org/
 
-**Laravel Javascript Validation** uses [JQueryValidation][]  and [php.js][] to validate forms. 
+Laravel Javascript Validation uses [JQueryValidation][]  and [php.js][] to validate forms. 
 This dependencies are bundled in the provided `public/vendor/jsvalidation/js/jsvalidation.js` file.
 
 To use this package you muts include jQuery and *before* the provided `public/vendor/jsvalidation/js/jsvalidation.js` script

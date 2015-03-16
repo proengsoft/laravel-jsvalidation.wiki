@@ -1,5 +1,5 @@
 You can install this package via composer. 
-Require `proengsoft/laravel-jsvalidation` in composer.json and run `composer update`.
+Require `proengsoft/laravel-jsvalidation` in composer.json.
 
     {
         "require": {
@@ -10,7 +10,7 @@ Require `proengsoft/laravel-jsvalidation` in composer.json and run `composer upd
         ...
     }
 
-Composer will download the package. After the package is downloaded, open `/config/app.php` and add the service provider and alias as below:
+Run `composer update` and Composer will download the package. After the package is downloaded, open `/config/app.php` and add the service provider and alias as below:
 
 ```php
     'providers' => array(

@@ -1,0 +1,1 @@
+*Laravel JAvascript Validation* uses 

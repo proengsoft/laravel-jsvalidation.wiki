@@ -13,11 +13,21 @@ This package allows to reuse your Laravel [Validation Rules][], [Messages][], [F
 The Javascript validations are made using [JQueryValidation][], that is compiled into javascript in the package. 
 
 
-### Feature overview
+#### Feature overview
 
 - Automatic creation of javascript validation based on your [Validation Rules][], [Messages][], [FormRequest][] and [Validators][].
-- All Laravel validations supported (except remotes)
 - Uhe package uses bundled [Jquery Validation Plugin](http://jqueryvalidation.org/)  
 - Unobtrusive integration, you can use independently of Laravel Form Builder. and no Javascript coding required.
 - Uses Laravel Localization to translate messages.
 - Can be configured in controllers or views.
+
+#### Supported Rules
+All Laravel validations rules ar supported with this exceptions:
+
+##### Exist
+Th `Exist` rule always return true due remote validations are not yet implemmented.
+
+##### Active URL
+The `Active URL` rule only checks if URL is valid, not check if URL is active. This is because client has network visibility
+ different than the server 
+

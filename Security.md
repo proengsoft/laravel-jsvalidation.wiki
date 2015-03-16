@@ -1,0 +1,1 @@
+If you discover any security related issues, please email a.moreno@proengsoft.com instead of using the issue tracker.

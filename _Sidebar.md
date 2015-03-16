@@ -3,7 +3,7 @@
 - [About](https://github.com/proengsoft/laravel-jsvalidation/wiki/Home)
 - [Installation](https://github.com/proengsoft/laravel-jsvalidation/wiki/Installation)
 - [Configuration](https://github.com/proengsoft/laravel-jsvalidation/wiki/Configuration)
-  - [Package Settings](https://github.com/proengsoft/laravel-jsvalidation/wiki/Package-Configuration)
+  - [Settings](https://github.com/proengsoft/laravel-jsvalidation/wiki/Settings)
   - [Dependencies](https://github.com/proengsoft/laravel-jsvalidation/wiki/Dependencies)
 - [Basic Usage](https://github.com/proengsoft/laravel-jsvalidation/wiki/Basic-Usage)
   - [Basic Example](https://github.com/proengsoft/laravel-jsvalidation/wiki/Basic-Example)

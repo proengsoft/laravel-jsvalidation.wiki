@@ -1,0 +1,1 @@
+The package works out of box if you are using [Bootstrap][http://getbootstrap.com/]

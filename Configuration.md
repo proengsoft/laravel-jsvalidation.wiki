@@ -3,6 +3,7 @@
 [Jquery Validation Plugin]: http://jqueryvalidation.org/
 [JQuery]: http://jquery.com/
 Since the package uses [Jquery Validation Plugin] you should include it in (and include jquery of course) your views. 
+
 After assets published, they will be copied to your public folder. 
  
 ```html

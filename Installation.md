@@ -14,7 +14,7 @@ Require `proengsoft/laravel-jsvalidation` in composer.json.
     "require": {
         "laravel/framework": "5.0.*",
         ...
-        "proengsoft/laravel-jsvalidation": "*"
+        "proengsoft/laravel-jsvalidation": "1.0.*"
     }
     ...
 }

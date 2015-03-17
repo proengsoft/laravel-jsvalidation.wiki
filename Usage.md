@@ -1,4 +1,4 @@
-### Creating using rules and messages
+#### Rules and Messages
 
 Laravel Javascript Validation ships with a simple, convenient facility for configuring rules error messages via the `JsValidator` facade.
 
@@ -39,3 +39,16 @@ you can customize the message for each rule.
 
 **Fourth *(optional)* argument`** passed to the `make` method is the JQuery selector to find the form to validate. By default this
 selector is `form` so, any form will be validated.  You can change the default selector in `config/jsvalidation.php` config file
+
+#### Form Request
+
+Yo also can use your [FormRequest][] to create the Javascript validations.
+
+```php
+$validator = JsValidator::formRequest('App\Http\Request\MyFormRequest');
+$validator = JsValidator::formRequest('App\Http\Request\MyFormRequest', '#my-form');
+```
+
+**First parameter** is the fully qualified class name or instance of the *FormRequest* that you want to validate.
+
+**Second *(optional)* parameter** is the JQuery form selector to find the form to validate.

@@ -9,7 +9,7 @@
 - [Basic Usage](https://github.com/proengsoft/laravel-jsvalidation/wiki/Basic-Usage)
   - [Basic Example](https://github.com/proengsoft/laravel-jsvalidation/wiki/Basic-Example)
   - [FormRequest Example](https://github.com/proengsoft/laravel-jsvalidation/wiki/FormRequest-Example)
-- [Validating Forms](https://github.com/proengsoft/laravel-jsvalidation/wiki/Validating-Forms)
+- [Usage](https://github.com/proengsoft/laravel-jsvalidation/wiki/Usage)
   - [Controller Validation](https://github.com/proengsoft/laravel-jsvalidation/wiki/Controller-Validation)
   - [FormRequest Validation](https://github.com/proengsoft/laravel-jsvalidation/wiki/FormRequest-Validation)
 - [Facade API](https://github.com/proengsoft/laravel-jsvalidation/wiki/Facade-API)

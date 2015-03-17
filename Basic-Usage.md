@@ -7,4 +7,4 @@ When the instance is printed in a view the Javascript code needed to validate yo
 
 To create validator you can use Laravel validation rules or defined Form Request
 - [Rulesets](Rulesets)
-- [FormRequest] (formRequest)
+- [Form Request] (formRequest)

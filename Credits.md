@@ -1,3 +1,3 @@
 - [Proengsoft](http://www.proengsoft.com/)
-- @torrentalle
+- @torrentalle (https://github.com/torrentalle)
 - [All Contributors](../../contributors)

@@ -6,3 +6,5 @@ If you use [FormRequest][] you could configure your validations directly in the 
 
 Here you can look some example implementations:
 
+- [Controller Validation](Controller Validation)
+- [FormRequest Vallidation](FormRequest Vallidation)

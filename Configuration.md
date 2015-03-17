@@ -19,7 +19,7 @@ The package works out of box with default settings if you are using [Bootstrap][
 
 - [Settings](Settings)
 - [Javascript Rendering](Javascript-Rendering)
-- [Dependencies]
+- [Dependencies](Dependencies)
 
 
  

@@ -15,7 +15,7 @@ ready to use parameters for [Jquery Validation Plugin][]. Refer the [documentati
 
 You can look the `resources/views/vendor/jsvalidation/bootstrap.php` for reference
 
-```php
+```js
 <script>
     jQuery(document).ready(function(){
         jQuery.validator.setDefaults({

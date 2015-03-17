@@ -23,7 +23,7 @@ class PostController extends Controller {
      */
     public function edit($post_id)
     {
-        $validator = JsValidator::make($this->validationRules]);
+        $validator = JsValidator::make($this->validationRules);
         $post = Post::find($post_id);
     
         return view('edit_post')->with([

@@ -1,4 +1,4 @@
-If you validates the forms using [FormRequest][], you can simply put your validation code in the view.
+If you validates the forms using [FormRequest]( http://laravel.com/docs/5.0/validation#form-request-validation), you can simply put your validation code in the view.
 
 ```php
 namespace App\Http\Requests;

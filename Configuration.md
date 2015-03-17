@@ -15,7 +15,11 @@ After assets published, they will be copied to your public folder.
  <script type="text/javascript" src="{{ asset('vendor/jsvalidation/js/jsvalidation.js')}}"></script>
 ```
 
-The package works out of box with default settings if you are using [Bootstrap][]. If you are not using Bootstrap you can
-modify the package [Settings](Settings) and [customize Javascript View](Javascript-Rendering) to adapt to your HTML layout. 
+The package works out of box with default settings if you are using [Bootstrap][]. If you are not using Bootstrap you can modify the package settings and views.
+
+- [Settings](Settings)
+- [Javascript Rendering](Javascript-Rendering)
+- [Dependencies]
+
 
  

@@ -1,6 +1,8 @@
 
 [Jquery Validation Plugin]: http://jqueryvalidation.org/
-This package uses [Jquery Validation Plugin][] to validate forms and show error messages. This JQuery plugin ins initialized when 
+This package uses [Jquery Validation Plugin][] to validate forms and show error messages. 
+
+This JQuery plugin is initialized when 
    `JsValidator` instance is converted to String or `render` method is called. 
      
 A View is used to render de Javascript initialization code. By default used view is defined in the [config file](Configuration) but

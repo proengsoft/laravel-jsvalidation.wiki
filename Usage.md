@@ -27,10 +27,10 @@ view the Javascript code needed to validate your form is rendered to the page.
        '#myform'
  );
 ```
-`The first argument` passed to the `make` method is the validation rules that should be applied to the data. The rule syntax is the same that 
+**The first argument** passed to the `make` method is the validation rules that should be applied to the data. The rule syntax is the same that 
 Laravel `Validation` class.
 
-`The second *(optional)* argument` passed to the `make` method is the custom error messages showed when validation fails.
+**The second *(optional)* argument** passed to the `make` method is the custom error messages showed when validation fails.
 By default `jsValidator` uses the Laravel messages translated according [Laravel Localization][] settings but if you want 
 you can customize the message for each rule.
 

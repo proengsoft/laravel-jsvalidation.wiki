@@ -8,7 +8,7 @@
   - [Dependencies](https://github.com/proengsoft/laravel-jsvalidation/wiki/Dependencies)
 - [Basic Usage](https://github.com/proengsoft/laravel-jsvalidation/wiki/Basic-Usage)
   - [Rulesets](https://github.com/proengsoft/laravel-jsvalidation/wiki/Rulesets)
-  - [Form Request](https://github.com/proengsoft/laravel-jsvalidation/wiki/FormRequest)
+  - [FormRequest](https://github.com/proengsoft/laravel-jsvalidation/wiki/FormRequest)
 - [Usage](https://github.com/proengsoft/laravel-jsvalidation/wiki/Usage)
   - [Controller Validation](https://github.com/proengsoft/laravel-jsvalidation/wiki/Controller-Validation)
   - [FormRequest Validation](https://github.com/proengsoft/laravel-jsvalidation/wiki/FormRequest-Validation)

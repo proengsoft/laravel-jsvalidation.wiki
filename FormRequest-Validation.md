@@ -1,7 +1,8 @@
 If you validates the forms using [FormRequest]( http://laravel.com/docs/5.0/validation#form-request-validation), you can simply put your validation code in the view.
 
+**StoreBlogPostRequest.php**
 ```php
-namespace App\Http\Requests;
+<?php namespace App\Http\Requests;
 use App\Http\Requests\Request;
 
 class StoreBlogPostRequest extends Request {
@@ -21,7 +22,8 @@ class StoreBlogPostRequest extends Request {
 
 }
 ```
- 
+
+ **post_edit.balde.php**
 ```html
  <!-- Scripts -->
  <script src="//cdnjs.cloudflare.com/ajax/libs/jquery/2.1.3/jquery.min.js"></script>

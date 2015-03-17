@@ -8,7 +8,7 @@
   - [Dependencies](Dependencies)
 - [Basic Usage](Basic-Usage)
   - [Rulesets](Rulesets)
-  - [Form Requests](FormRequest)
+  - [Form Requests](Form-Requests)
 - [Validating Forms](Validating-Forms)
   - [Controller Validation](Controller-Validation)
   - [FormRequest Validation](FormRequest-Validation)

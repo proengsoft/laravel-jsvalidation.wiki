@@ -1,6 +1,5 @@
 [Laravel Validation]:http://laravel.com/docs/5.0/validation
-Class and rule syntax are the same that [Laravel Validation][] class implements. When the instance is printed in a 
-view the Javascript code needed to validate your form is rendered to the page. 
+Class and rule syntax are the same that [Laravel Validation][] class implements. 
 
 ```php
  $validator = JsValidator::make(

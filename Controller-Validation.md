@@ -54,7 +54,7 @@ class PostController extends Controller {
 
  ``` 
 
-In the view you simply should print the *validator* object passed to the view. Remember that this package depends of JQuery and
+In the view you simply should print the *validator* object passed to the view. **Remember** that this package depends of JQuery and
 you have to include before that *jsvalidation.js*
  
  ```html

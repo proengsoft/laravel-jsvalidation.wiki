@@ -1,5 +1,6 @@
 This is a basic example of how to reuse your validation rules in the controller .
 
+**PostController.php**
 ```php
 namespace App\Http\Controllers;
 
@@ -57,6 +58,7 @@ class PostController extends Controller {
 In the view you simply should print the *validator* object passed to the view. **Remember** that this package depends of JQuery and
 you have to include before that *jsvalidation.js*
  
+**edit_post.balde.php**
  ```html
  <div class="container">
      <div class="row">

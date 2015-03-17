@@ -4,7 +4,7 @@ The main goal of this package is the ability to reuse your PHP validation logic 
 
 If you use [FormRequest][] you could configure your validations directly in the view.
 
-Here you can look some example implementations to see how the package works:
+Here you can look some examples of how to use this package:
 
 - [Controller Validation Example](Controller Validation)
 - [FormRequest Vallidation Example](FormRequest Vallidation)

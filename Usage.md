@@ -1,3 +1,4 @@
+### Creating using rules and messages
 
 Laravel Javascript Validation ships with a simple, convenient facility for configuring rules error messages via the `JsValidator` facade.
 

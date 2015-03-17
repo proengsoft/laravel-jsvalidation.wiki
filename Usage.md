@@ -36,5 +36,5 @@ you can customize the message for each rule.
 
 **Third *(optional)* argument`**  passed to the `make` method is the custom attribute name displayed in error messages.
 
-**`The fourth *(optional)* argument`** passed to the `make` method is the JQuery selector to find the form to validate. By default this
+**Fourth *(optional)* argument`** passed to the `make` method is the JQuery selector to find the form to validate. By default this
 selector is `form` so, any form will be validated.  You can change the default selector in `config/jsvalidation.php` config file

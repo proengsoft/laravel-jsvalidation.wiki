@@ -15,6 +15,7 @@
 - [Facade API](Facade-API)
 - [Testing](Testing)
 - [Contributing] (Contributing)
+- [Changelog] (https://github.com/proengsoft/laravel-jsvalidation/blob/master/CHANGELOG.md)
 - [Security] (Security)
 - [Credits] (Credits)
 - [License] (https://github.com/proengsoft/laravel-jsvalidation/blob/master/LICENSE.md)

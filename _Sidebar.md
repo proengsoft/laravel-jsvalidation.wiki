@@ -12,7 +12,7 @@
 - [Validating Forms](Validating-Forms)
   - [Controller Validation](Controller-Validation)
   - [FormRequest Validation](FormRequest-Validation)
-- [Facade API](Facade-API)
+- [Facade Reference](Facade-Reference)
 - [Testing](Testing)
 - [Contributing] (Contributing)
 - [Changelog] (https://github.com/proengsoft/laravel-jsvalidation/blob/master/CHANGELOG.md)

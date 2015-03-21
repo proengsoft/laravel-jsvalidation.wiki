@@ -1,3 +1,4 @@
+[JQuery selector]: http://api.jquery.com/category/selectors/ 
 The Laravel Javascript Jalidation package comes with a handy Facade to make creating and rendering  your validators easily.
 
 
@@ -11,14 +12,12 @@ Creates JsValidator instance based on rules and message arrays
 
 
 
-
-
 ##### Arguments
 
-* `$rules` (array)
-* $messages **array**
-* $customAttributes **array**
-* $selector **null|string**
+* `$rules` (array)  Validation rules used. *Required* 
+* `$messages` (array)  Messages showed when validation fails. *Optional*, if empty default localized laravel messages are used.
+* `$customAttributes` (array) Custom attribute names. *Optional*
+* `$selector ` (string) [JQuery selector][] to select the HTML form to validate.
 
 ##### Returns
 

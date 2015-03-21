@@ -44,7 +44,7 @@ Creates JsValidator instance based on FormRequest
 
 ##### Returns
 
-* Proengsoft\JsValidation\JsValidator instance
+* [\Proengsoft\JsValidation\JsValidator](JsValidator-Object) instance
 
 
 
@@ -67,6 +67,6 @@ Creates JsValidator instance based on Validator
 
 ##### Returns
 
-* Proengsoft\JsValidation\JsValidator instance
+* [\Proengsoft\JsValidation\JsValidator](JsValidator-Object) instance
 
 

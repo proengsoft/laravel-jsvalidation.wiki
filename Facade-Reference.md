@@ -5,9 +5,9 @@ Methods
 -------
 
 
-### JsValidator::make()
+#### JsValidator::make()
 
-```
+```php
 JsValidator::make()(array $rules, array $messages, array $customAttributes, null|string $selector)
 ```
 
@@ -17,18 +17,21 @@ Creates JsValidator instance based on rules and message arrays
 
 
 
-#### Arguments
+##### Arguments
 
 * $rules **array**
 * $messages **array**
 * $customAttributes **array**
 * $selector **null|string**
 
+#### Returns
+
+* Proengsoft\JsValidation\JsValidator instance
 
 
-### JsValidator::formRequest()
+#### JsValidator::formRequest()
 
-```
+```php
 JsValidator::formRequest()($formRequest, null $selector)
 ```
 
@@ -38,16 +41,20 @@ Creates JsValidator instance based on FormRequest
 
 
 
-#### Arguments
+##### Arguments
 
 * $formRequest **mixed**
 * $selector **null**
 
+#### Returns
+
+* Proengsoft\JsValidation\JsValidator instance
 
 
-### JsValidator::validator()
 
-```
+#### JsValidator::validator()
+
+```php
 JsValidator::validator()(\Illuminate\Contracts\Validation\Validator $validator, null $selector)
 ```
 
@@ -62,5 +69,8 @@ Creates JsValidator instance based on Validator
 * $validator **Illuminate\Contracts\Validation\Validator**
 * $selector **null**
 
+#### Returns
+
+* Proengsoft\JsValidation\JsValidator instance
 
 

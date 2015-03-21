@@ -24,7 +24,7 @@
 
 ---
 
-### Facade Reference
+### [Facade Reference](Facade)
 
 * [`JsValidator::make()`](Facade#jsvalidatormake) 
 * [`JsValidator::formRequest()`](Facade#jsvalidatorformrequest) 

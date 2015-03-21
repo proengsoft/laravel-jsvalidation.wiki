@@ -15,7 +15,7 @@ Creates JsValidator instance based on rules and message arrays
 
 ##### Arguments
 
-* $rules **array**
+* `$rules` (array)
 * $messages **array**
 * $customAttributes **array**
 * $selector **null|string**

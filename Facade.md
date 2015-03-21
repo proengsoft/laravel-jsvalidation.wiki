@@ -24,7 +24,7 @@ Creates JsValidator instance based on rules and message arrays
 
 ##### Returns
 
-* [Proengsoft\JsValidation\JsValidator]() instance
+* [Proengsoft\JsValidation\JsValidator][] instance
 
 
 #### JsValidator::formRequest()

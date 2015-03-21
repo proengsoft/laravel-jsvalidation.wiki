@@ -22,8 +22,10 @@
 - [Credits] (Credits)
 - [License] (https://github.com/proengsoft/laravel-jsvalidation/blob/master/LICENSE.md)
 
+---
+
 ### Facade Reference
 
-- [`JsValidator::make()`](Facade#jsvalidatormake) 
-- [`JsValidator::formRequest()`](Facade#jsvalidatorformrequest) 
-- [`JsValidator::validator()`](Facade#jsvalidatorvalidator) 
+* [`JsValidator::make()`](Facade#jsvalidatormake) 
+* [`JsValidator::formRequest()`](Facade#jsvalidatorformrequest) 
+* [`JsValidator::validator()`](Facade#jsvalidatorvalidator) 

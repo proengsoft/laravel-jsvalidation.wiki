@@ -24,7 +24,7 @@ Creates JsValidator instance based on rules and message arrays
 * $customAttributes **array**
 * $selector **null|string**
 
-#### Returns
+##### Returns
 
 * Proengsoft\JsValidation\JsValidator instance
 
@@ -46,7 +46,7 @@ Creates JsValidator instance based on FormRequest
 * $formRequest **mixed**
 * $selector **null**
 
-#### Returns
+##### Returns
 
 * Proengsoft\JsValidation\JsValidator instance
 
@@ -64,12 +64,12 @@ Creates JsValidator instance based on Validator
 
 
 
-#### Arguments
+##### Arguments
 
 * $validator **Illuminate\Contracts\Validation\Validator**
 * $selector **null**
 
-#### Returns
+##### Returns
 
 * Proengsoft\JsValidation\JsValidator instance
 

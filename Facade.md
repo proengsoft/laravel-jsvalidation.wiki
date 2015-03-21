@@ -9,12 +9,12 @@ The Laravel Javascript Jalidation package comes with a handy Facade to make crea
 
 #### JsValidator::make()
 
+Creates JsValidator instance based on rules and message arrays.
+
+
 ```php
 JsValidator::make($rules, $messages, $customAttributes, $selector)
 ```
-
-Creates JsValidator instance based on rules and message arrays.
-
 
 
 ##### Arguments
@@ -51,12 +51,12 @@ $validator = JsValidator::make(
 
 #### JsValidator::formRequest()
 
+Creates JsValidator instance based on FormRequest.
+
+
 ```php
 JsValidator::formRequest($formRequest, $selector)
 ```
-
-Creates JsValidator instance based on FormRequest.
-
 
 
 ##### Arguments
@@ -81,12 +81,12 @@ $validator = JsValidator::formRequest(
 
 #### JsValidator::validator()
 
+Creates JsValidator instance based on Validator instance. 
+
+
 ```php
 JsValidator::validator()(\Illuminate\Contracts\Validation\Validator $validator, null $selector)
 ```
-
-Creates JsValidator instance based on Validator instance. 
-
 
 
 ##### Arguments

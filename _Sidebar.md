@@ -9,7 +9,7 @@
 - [Basic Usage](Basic-Usage)
   - [Rulesets](Rulesets)
   - [Form Requests](Form-Requests)
-- [Validating Forms](Validating-Forms)
+- [Validation Examples](Validating-Forms)
   - [Controller Example](Controller-Validation)
   - [FormRequest Example](FormRequest-Validation)
 - [Facade Reference](Facade-Reference)

@@ -10,6 +10,8 @@ The Laravel Javascript Jalidation package comes with a handy Facade to make crea
 * [`JsValidator::formRequest()`](#jsvalidatorformrequest) 
 * [`JsValidator::validator()`](#jsvalidatorvalidator) 
 
+------------
+
 #### JsValidator::make()
 
 Creates JsValidator instance based on rules and message arrays.
@@ -25,7 +27,7 @@ JsValidator::make($rules, $messages, $customAttributes, $selector)
 * `$rules` (array)  Validation rules using the [Laravel Validation Rules][] syntax. used. *Required* 
 * `$messages` (array)  Messages showed when validation fails. *Optional*, if empty default localized laravel messages are used.
 * `$customAttributes` (array) Custom attribute names. *Optional*
-* `$selector ` (string) [JQuery selector][] to select the HTML form to be validated. *Optional*, by default `form` will be used. 
+* `$selector ` (string) [JQuery selector][] to select the HTML form to be validated. *Optional*, by default value defined in [[Configuration]]  will be used. 
 
 ##### Returns
 

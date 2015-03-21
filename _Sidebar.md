@@ -12,9 +12,6 @@
 - [Validation Examples](Validating-Forms)
   - [Controller Example](Controller-Validation-Example)
   - [FormRequest Example](FormRequest-Validation-Example)
-- [API Reference](API-Reference)
-  - [Facade](Facade)
-  - [JsValidator Object](JsValidator-Object)
 - [Testing](Testing)
 - [Contributing] (Contributing)
 - [Changelog] (https://github.com/proengsoft/laravel-jsvalidation/blob/master/CHANGELOG.md)
@@ -28,4 +25,12 @@
 
 * [`JsValidator::make()`](Facade#jsvalidatormake) 
 * [`JsValidator::formRequest()`](Facade#jsvalidatorformrequest) 
-* [`JsValidator::validator()`](Facade#jsvalidatorvalidator) 
+* [`JsValidator::validator()`](Facade#jsvalidatorvalidator)
+
+---
+
+### [JsValidator Class](JsValidator-Class)
+ 
+* [`Arrayable interface`](JsValidator-Object#arrayableinterface) 
+* [`render()`](JsValidator-Object#render) 
+* [`__toString()`](JsValidator-Object#tostring) 

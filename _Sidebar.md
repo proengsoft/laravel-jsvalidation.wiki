@@ -14,7 +14,7 @@
   - [FormRequest Example](FormRequest-Validation-Example)
 - [API Reference](API-Reference)
   - [Facade](Facade)
-  - [JsValidator](JsValidator)
+  - [JsValidator Object](JsValidator-Object)
 - [Testing](Testing)
 - [Contributing] (Contributing)
 - [Changelog] (https://github.com/proengsoft/laravel-jsvalidation/blob/master/CHANGELOG.md)

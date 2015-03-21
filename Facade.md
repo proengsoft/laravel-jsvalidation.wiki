@@ -31,7 +31,7 @@ JsValidator::make($rules, $messages, $customAttributes, $selector)
 
 ##### Returns
 
-* [\Proengsoft\JsValidation\JsValidator](JsValidator-Object) instance
+* [\Proengsoft\JsValidation\JsValidator](JsValidator-Class) instance
 
 
 ##### Example
@@ -71,7 +71,7 @@ JsValidator::formRequest($formRequest, $selector)
 
 ##### Returns
 
-* [\Proengsoft\JsValidation\JsValidator](JsValidator-Object) instance
+* [\Proengsoft\JsValidation\JsValidator](JsValidator-Class) instance
 
 
 ##### Example
@@ -101,7 +101,7 @@ JsValidator::validator()(\Illuminate\Contracts\Validation\Validator $validator, 
 
 ##### Returns
 
-* [\Proengsoft\JsValidation\JsValidator](JsValidator-Object) instance
+* [\Proengsoft\JsValidation\JsValidator](JsValidator-Class) instance
 
 
 ##### Example

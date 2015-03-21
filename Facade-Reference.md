@@ -1,4 +1,4 @@
-(\Proengsoft\JsValidation\JsValidator):API-JsValidator
+[\Proengsoft\JsValidation\JsValidator]:API-JsValidator
 
 The Laravel Javascript Jalidation package comes with a handy Facade to make creating and rendering  your validators easily.
 

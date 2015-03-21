@@ -8,7 +8,7 @@ JsValidator Facade
 #### JsValidator::make()
 
 ```php
-JsValidator::make()(array $rules, array $messages, array $customAttributes, null|string $selector)
+\Proengsoft\JsValidation\JsValidator JsValidator::make(array $rules, array $messages, array $customAttributes, null|string $selector)
 ```
 
 Creates JsValidator instance based on rules and message arrays

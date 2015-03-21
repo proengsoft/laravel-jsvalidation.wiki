@@ -9,7 +9,7 @@
 - [Basic Usage](Basic-Usage)
   - [Rulesets](Rulesets)
   - [Form Requests](Form-Requests)
-- [Validation Examples](Validating-Forms)
+- [Validation Examples](Validating-Examples)
   - [Controller Example](Controller-Validation-Example)
   - [FormRequest Example](FormRequest-Validation-Example)
 - [Testing](Testing)

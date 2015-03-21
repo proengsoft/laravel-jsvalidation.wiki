@@ -1,4 +1,4 @@
-[\Proengsoft\JsValidation\JsValidator]:API-JsValidator
+(\Proengsoft\JsValidation\JsValidator):API-JsValidator
 
 The Laravel Javascript Jalidation package comes with a handy Facade to make creating and rendering  your validators easily.
 
@@ -28,7 +28,7 @@ Creates JsValidator instance based on rules and message arrays
 
 ##### Returns
 
-* Proengsoft\JsValidation\JsValidator instance
+* [Proengsoft\JsValidation\JsValidator][] instance
 
 
 #### JsValidator::formRequest()

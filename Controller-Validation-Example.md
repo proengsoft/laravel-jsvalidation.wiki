@@ -63,7 +63,7 @@ you have to include before that *jsvalidation.js*
  <div class="container">
      <div class="row">
          <div class="col-md-10 col-md-offset-1">
-             <form class="form-horizontal" role="form" method="POST" action="" id="ddd">
+             <form class="form-horizontal" role="form" method="POST" action="" id="my-form">
                  <div class="form-group">
                      <label class="col-md-4 control-label">Title</label>
                      <div class="col-md-6">
@@ -71,7 +71,7 @@ you have to include before that *jsvalidation.js*
                      </div>
                  </div>
                  <div class="form-group">
-                     <label class="col-md-4 control-label">Array</label>
+                     <label class="col-md-4 control-label">Body</label>
                      <div class="col-md-6">
                          <textarea name="body"></textarea>
                      </div>
@@ -85,6 +85,6 @@ you have to include before that *jsvalidation.js*
  <script src="//cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.1/js/bootstrap.min.js"></script>
  
  <!-- Laravel Javascript Validation -->
- <script type="text/javascript" src="{{ asset('vendor/jsvalidation/js/jsvalidation.js')}}"></script>
+ <script type="text/javascript" src="{{ asset('vendor/jsvalidation/js/jsvalidation.js', '#my-form')}}"></script>
  {!! $validator !!}
  ```

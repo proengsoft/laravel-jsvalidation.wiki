@@ -1,4 +1,4 @@
-Yo also can use your [FormRequest][] to create the Javascript validations.
+Yo also can use your [FormRequest](http://laravel.com/docs/5.0/validation#form-request-validation) to create the Javascript validations.
 
 ```php
 $validator = JsValidator::formRequest('App\Http\Request\MyFormRequest');

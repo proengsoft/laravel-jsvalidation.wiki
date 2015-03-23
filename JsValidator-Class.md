@@ -7,6 +7,7 @@ The mainly use of this object is to provide the converted rules and messages to 
  
 To customize the view refer to [[Javascript Rendering]] and [JQuery Validation Plugin][] documentation.
 
+-----
 
 #### Arrayable interface
 
@@ -16,7 +17,7 @@ This class implements [Illuminate\Contracts\Support\Arrayable][] interface tho p
 * `rules` [JQuery Validation Plugin] rules to validate the form
 * `messages` Messages displayed when validation fails.  
 
------
+
 
 #### render($view)
 
@@ -24,7 +25,7 @@ This class implements [Illuminate\Contracts\Support\Arrayable][] interface tho p
 Render the specified view with validator data
 
 
-##### Arguments
+###### Arguments
 
 * `$view` ([lluminate\Contracts\View\View](http://laravel.com/api/5.0/Illuminate/Contracts/View/View.html)|string|null)
 [View](http://laravel.com/docs/5.0/views) used to render the Javascript initialization code.
@@ -32,11 +33,11 @@ Render the specified view with validator data
  
 
 
-##### Return
+###### Return
 
 * `string`. the html and Javascript code to initialize the validators. 
 
-##### Example
+###### Example
 
 *Controller*
 ```php

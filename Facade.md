@@ -53,6 +53,7 @@ $validator = JsValidator::make(
 )
 ```
 
+-----
 
 #### JsValidator::formRequest()
 
@@ -83,6 +84,7 @@ $validator = JsValidator::formRequest(
 );
 ```
 
+-----
 
 #### JsValidator::validator()
 

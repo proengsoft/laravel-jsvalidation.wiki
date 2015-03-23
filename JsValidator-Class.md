@@ -25,7 +25,7 @@ This class implements [Illuminate\Contracts\Support\Arrayable][] interface tho p
 Render the specified view with validator data
 
 
-###### Arguments
+##### Arguments
 
 * `$view` ([lluminate\Contracts\View\View](http://laravel.com/api/5.0/Illuminate/Contracts/View/View.html)|string|null)
 [View](http://laravel.com/docs/5.0/views) used to render the Javascript initialization code.
@@ -33,11 +33,11 @@ Render the specified view with validator data
  
 
 
-###### Return
+##### Return
 
 * `string`. the html and Javascript code to initialize the validators. 
 
-###### Example
+##### Example
 
 *Controller*
 ```php
@@ -52,6 +52,8 @@ Render the specified view with validator data
     </form>
     {!! $validator->render('my-custom-javascript-view') !!}
 ```
+
+------
 
 #### __toString()
 

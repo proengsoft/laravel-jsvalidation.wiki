@@ -7,6 +7,11 @@ The mainly use of this object is to provide the converted rules and messages to 
  
 To customize the view refer to [[Javascript Rendering]] and [JQuery Validation Plugin][] documentation.
 
+* [Arrayable interface](#arrayable-interface)
+* [render()](#renderview)
+* [__toString()](#__tostring)
+
+
 -----
 
 #### Arrayable interface

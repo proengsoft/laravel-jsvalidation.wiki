@@ -31,6 +31,6 @@
 
 ### [JsValidator Class](JsValidator-Class)
  
-* [`Arrayable interface`](JsValidator-Class#arrayableinterface) 
-* [`render()`](JsValidator-Class#render) 
-* [`__toString()`](JsValidator-Class#tostring) 
+* [`Arrayable interface`](JsValidator-Class#arrayable-interface) 
+* [`render()`](JsValidator-Class#renderview) 
+* [`__toString()`](JsValidator-Class#__tostring) 

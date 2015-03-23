@@ -16,6 +16,7 @@ This class implements [Illuminate\Contracts\Support\Arrayable][] interface tho p
 * `rules` [JQuery Validation Plugin] rules to validate the form
 * `messages` Messages displayed when validation fails.  
 
+-----
 
 #### render($view)
 

@@ -37,7 +37,7 @@ Run `composer update` and Composer will download the package. After the package 
     ),
 ```
 
-Also you need to publish configuration file and assets by running the following Artisan commands.
+Also you need to publish configuration file, assets and view by running the following Artisan commands.
 
 ```sh
 $ php artisan vendor:publish

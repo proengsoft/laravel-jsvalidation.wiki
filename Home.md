@@ -13,6 +13,7 @@
 [Messages]: http://laravel.com/docs/5.0/validation#error-messages-and-views
 [Laravel Localization]: http://laravel.com/docs/5.0/localization 
 [Validation]: http://laravel.com/docs/5.0/validation 
+[Validation Rules]: http://laravel.com/docs/5.0/validation#available-validation-rules
 
 This package allows to reuse your Laravel [Validation Rules][], [Messages][], [FormRequest][] and [Validators][] to validate forms transparently in client side without need to write any Javascript code or use HTML Builder Class. 
 
@@ -28,7 +29,7 @@ You can validate forms automatically referencing it to your defined validations.
 - Can be configured in controllers or views.
 
 #### Supported Rules
-All Laravel validations rules ar supported with this exceptions:
+All Laravel [Validation Rules][] are supported with this exceptions:
 
 ##### Exist
 The `Exist` rule always return true due remote validations are not yet implemmented.

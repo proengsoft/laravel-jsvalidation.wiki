@@ -7,4 +7,4 @@ If you use [FormRequest][] you could configure your validations directly in the 
 Here you can look some examples of how to use this package:
 
 - [Controller Validation Example](Controller-Validation-Example)
-- [FormRequest Vallidation Example](FormRequest-Vallidation-Example)
+- [FormRequest Vallidation Example](FormRequest-Validation-Example)

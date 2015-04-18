@@ -28,7 +28,7 @@ class StoreBlogPostRequest extends Request {
 
 and in the view you can reference it
 
- **post_edit.balde.php**
+ **post_edit.blade.php**
 ```html
 <div class="container">
      <div class="row">

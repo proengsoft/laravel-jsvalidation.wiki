@@ -4,6 +4,8 @@ This is a basic example of how to reuse your validation rules in the controller 
 ```php
 namespace App\Http\Controllers;
 
+use JsValidator;
+
 class PostController extends Controller {
 
     /**

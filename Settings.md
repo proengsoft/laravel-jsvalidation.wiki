@@ -16,14 +16,16 @@ You can customize some options modifying the `config/jsvalidation.php` file
      */
     'form_selector' => 'form',
 ```
-##### view
+##### Parameters
+
+###### view
 
 The `view` parameter specifies the view that will be loaded by default when the validator is rendered. 
 
 This view is responsive to generate 
  the javascript needed to validate the form. By default, [Bootstrap][] compatible view is provided. In any case you can can customize this view or create new one.
  
-##### form_selector 
+###### form_selector 
 
 The `form_selector` parameter specifies the default jQuery selector used to find the form element to validate. 
 

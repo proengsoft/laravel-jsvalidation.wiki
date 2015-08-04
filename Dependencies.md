@@ -6,7 +6,7 @@ This dependencies are bundled in the provided `public/vendor/jsvalidation/js/jsv
 
 This package also depends of [jQuery](http://jquery.com), but it's not bundled into provided script, you have to include manually
 
-To use this package you muts include jQuery and *before* the provided `public/vendor/jsvalidation/js/jsvalidation.js` script
+To use this package you must include jQuery and *before* the provided `public/vendor/jsvalidation/js/jsvalidation.js` script
 
 ```html
 <html>

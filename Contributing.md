@@ -1,4 +1,4 @@
-Contributions are **welcome** and will be fully **credited**.
+Contributions are **welcome**.
 
 We accept contributions via Pull Requests on [Github](https://github.com/proengsoft/laravel-jsvalidation).
 

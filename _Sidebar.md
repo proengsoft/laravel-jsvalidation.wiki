@@ -29,7 +29,7 @@
 
 ---
 
-### [JsValidator Class](JsValidator-Class)
+### [JsValidator Reference](JsValidator-Reference)
  
 * [`Arrayable interface`](JsValidator-Class#arrayable-interface) 
 * [`render()`](JsValidator-Class#renderview) 

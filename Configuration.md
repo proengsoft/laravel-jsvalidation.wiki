@@ -2,7 +2,7 @@
 [Bootstrap]:http://getbootstrap.com/
 [Jquery Validation Plugin]: http://jqueryvalidation.org/
 [JQuery]: http://jquery.com/
-Since the package uses [Jquery Validation Plugin] you should include it in (and include jquery of course) your views. 
+The package uses [Jquery Validation Plugin] bundled into [jsvalidation.js](https://github.com/proengsoft/laravel-jsvalidation/blob/master/public/js/jsvalidation.js) to perform Laravel Validations , so you must include  include it your views after jquery.
 
 After assets published, they will be copied to your public folder. 
  

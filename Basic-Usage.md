@@ -2,7 +2,7 @@ Laravel Javascript Validation ships with a simple, convenient facility for confi
 
 When `JsValidator` instance is printed in a view, the Javascript code needed to validate your form is rendered to the page. 
 
-##### Create Javascript validations from Laravel Form Request
+##### Create Javascript validations using Laravel Form Request
 The easiest way to create Javascript validations is using [Laravel Form Request Validation](http://laravel.com/docs/5.1/validation#form-request-validation).
 
 You can call the [JsValidator::formRequest()](https://github.com/proengsoft/laravel-jsvalidation/wiki/Facade#jsvalidatorformrequest) from your view passing your *FormRequest* to be validated. The javascript code will be generated using the configured template.

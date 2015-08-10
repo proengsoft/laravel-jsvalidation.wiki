@@ -58,7 +58,7 @@ Render the specified view with validator data
     <form>
         <input name="name" />
     </form>
-    {!! $validator->render('my-custom-javascript-view') !!}
+    {!! $validator->render('my-custom-javascript-view', '#my-morm-id') !!}
 ```
 
 ------

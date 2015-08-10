@@ -24,7 +24,7 @@ This class implements [Illuminate\Contracts\Support\Arrayable][] interface tho p
 
 -----
 
-#### render($view)
+#### render($view, $selector)
 
 
 Render the specified view with validator data
@@ -34,9 +34,12 @@ Render the specified view with validator data
 
 * `$view` ([lluminate\Contracts\View\View](http://laravel.com/api/5.0/Illuminate/Contracts/View/View.html)|string|null)
 [View](http://laravel.com/docs/5.0/views) used to render the Javascript initialization code.
- *Optional*, by default view definned in [[Configuration]] will be used by default.
+ *Optional*, view definned in [[Configuration]] will be used by default.
  
-
+* `$selector` (string|null)
+[JQuery Selector](https://api.jquery.com/category/selectors/) used to select the form to be validated.
+ *Optional*, selector defined in [[Configuration]] will be used by default.
+ 
 
 ##### Return
 

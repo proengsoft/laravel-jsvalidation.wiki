@@ -3,8 +3,6 @@
 [Jquery Validation Plugin]: http://jqueryvalidation.org/
 [JQuery]: http://jquery.com/
 The package uses [Jquery Validation Plugin] bundled into [jsvalidation.js](https://github.com/proengsoft/laravel-jsvalidation/blob/master/public/js/jsvalidation.js) to perform Laravel Validations , so you must include  include it your views after jquery.
-
-After assets published, they will be copied to your public folder. 
  
 ```html
  <!-- Scripts -->

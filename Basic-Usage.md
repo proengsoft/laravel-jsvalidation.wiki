@@ -1,7 +1,6 @@
-Laravel Javascript Validation ships with a simple, convenient facility for configuring rules error messages via the `JsValidator` facade.
+Laravel Javascript Validation ships with a simple, convenient facility for configuring rules error messages via the [JsValidator Facade](https://github.com/proengsoft/laravel-jsvalidation/wiki/Facade).
 
-The `JsValidator` created by the *Facade* inherits from [Laravel Validation](http://laravel.com/docs/5.0/validation), so you can use all methods and procedures that Laravel provides to 
-setup your validations.
+
 
 When the instance is printed in a view the Javascript code needed to validate your form is rendered to the page. 
 

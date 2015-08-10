@@ -7,7 +7,7 @@
   - [Javascript Rendering](Javascript-Rendering)
   - [Dependencies](Dependencies)
 - [Basic Usage](Basic-Usage)
-  - [Rulesets](Rulesets)
+  - [Laravel Rules](Rules)
   - [Form Requests](Form-Requests)
 - [Validation Examples](Validating-Examples)
   - [Controller Example](Controller-Validation-Example)

@@ -2,7 +2,7 @@ Laravel Javascript Validation ships with a simple, convenient facility for confi
 
 When `JsValidator` instance is printed in a view, the Javascript code needed to validate your form is rendered to the page. 
 
-##### Create Javascript validations using Laravel Form Request
+#### Create Javascript validations using Laravel Form Request
 The easiest way to create Javascript validations is using [Laravel Form Request Validation](http://laravel.com/docs/5.1/validation#form-request-validation).
 
 You can call the [JsValidator::formRequest()](https://github.com/proengsoft/laravel-jsvalidation/wiki/Facade#jsvalidatorformrequest) from your view passing your *FormRequest* to be validated. The javascript code will be generated using the configured template.
@@ -23,7 +23,7 @@ You can get mor information how to use [FormRequests](http://laravel.com/docs/5.
 - [JsValidator::formRequest() reference](https://github.com/proengsoft/laravel-jsvalidation/wiki/Facade#jsvalidatorformrequest)
 - [FormRequest Example](FormRequest Validation Example)
 
-##### Create Javascript validations using rules
+#### Create Javascript validations using rules
 You can create Javascript validations using [Laravel Validation Rules](http://laravel.com/docs/5.1/validation#available-validation-rules) syntax 
 
 ```php
@@ -48,7 +48,7 @@ You can get bor information of how to use Laravel rules to generate Javascript v
 
 
 
-##### Disable Javascript validation for certain fields
+#### Disable Javascript validation for certain fields
 
 Is possible disabe javascript validation for certain fields. To do that you have to add `no_js_validation` to fields rules.
 

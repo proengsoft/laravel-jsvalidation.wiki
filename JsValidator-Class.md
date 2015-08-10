@@ -65,16 +65,12 @@ Render the specified view with validator data
 
 #### __toString()
 
-When this class is converted to *string* is called `render` method with default view
+When this class is converted to *string* is called `render` method with default view and selector
 
 ```php
     public function __toString()
     {
-        try {
-            return $this->render();
-        } catch (\Exception $e) {
-            return '';
-        }
+         return $this->render();
     }
 ```
 

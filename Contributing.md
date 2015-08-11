@@ -1,7 +1,6 @@
-Contributions are **welcome**.
 [Laravel Elixir]: http://laravel.com/docs/5.1/elixir
 
-We accept contributions via Pull Requests on [Github](https://github.com/proengsoft/laravel-jsvalidation).
+Contributions are **welcome**. We accept contributions via Pull Requests on [Github](https://github.com/proengsoft/laravel-jsvalidation).
 
 #### Building Javascript files
 

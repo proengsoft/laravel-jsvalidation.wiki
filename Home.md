@@ -29,5 +29,5 @@ You can validate forms automatically referencing it to your defined validations.
 - Can be configured in controllers or views.
 
 #### Supported Rules
-All Laravel [Validation Rules][] are supported.  [ActiveURL](http://laravel.com/docs/5.1/validation#rule-active-url), [Unique](http://laravel.com/docs/5.1/validation#rule-unique) and [Exists](http://laravel.com/docs/5.1/validation#rule-exists) rules are validated vi AJAX
+All Laravel [Validation Rules][] are supported.  [ActiveURL](http://laravel.com/docs/5.1/validation#rule-active-url), [Unique](http://laravel.com/docs/5.1/validation#rule-unique) and [Exists](http://laravel.com/docs/5.1/validation#rule-exists) rules are validated automatically via AJAX
 

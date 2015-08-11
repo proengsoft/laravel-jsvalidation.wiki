@@ -1,7 +1,20 @@
 Contributions are **welcome**.
+[Laravel Elixir]: http://laravel.com/docs/5.1/elixir
 
 We accept contributions via Pull Requests on [Github](https://github.com/proengsoft/laravel-jsvalidation).
 
+#### Building Javascript files
+
+All Javascript dependencies are managed with [Bower](http://bower.io/). They are mixed and minimized in a `public/js` folder using [Laravel Elixir][].
+
+Before to build the Javascript files you need to have [Laravel Elixir][] installed. You can see in the [Laravel Documentation](http://laravel.com/docs/5.1/elixir#installation) how to setup your environment.
+
+To build the files, install bower packages and use [Gulp](http://laravel.com/docs/5.1/elixir#running-elixir) to mix them.
+
+```
+bower update
+gulp
+```
 
 #### Pull Requests
 

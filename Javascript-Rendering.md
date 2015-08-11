@@ -9,7 +9,7 @@ A View is used to render de Javascript initialization code. By default used view
 you can choose dynamically the View used to initialize the Javascript using `render` method.
 
 ```php
-JsValidator::make(['name'=>'required'])->render('mycustomvalidation');
+JsValidator::make(['name'=>'required'])->view('mycustomvalidation');
 ```
 
 You can customize the view used for the Javascript initialization. The `JsValidator` data is passed to view to provide 

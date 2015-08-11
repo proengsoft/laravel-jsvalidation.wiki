@@ -9,3 +9,8 @@ $ phpunit
 
 #### Continuous Integration
 The code is continuously reviewed by different Continuous Integration Services
+
+| Service     | Results      |
+|-------------|--------------|
+| [Travis CI](https://travis-ci.org/proengsoft/laravel-jsvalidation) | [![Build Status](https://travis-ci.org/proengsoft/laravel-jsvalidation.svg?branch=master)](https://travis-ci.org/proengsoft/laravel-jsvalidation) |
+

@@ -7,9 +7,9 @@ The mainly use of this object is to provide the converted rules and messages to 
  
 To customize the view refer to [[Javascript Rendering]] and [JQuery Validation Plugin][] documentation.
 
-* [`public function selector()`](#selector)
-* [`public function view()`](#view)
-* [`public function render()`](#renderview)
+* [`public function selector()`](#selectorselector)
+* [`public function view()`](#viewview)
+* [`public function render()`](#renderview-selector)
 * [`Arrayable interface`](#arrayable-interface)
 * [`public function __toString()`](#__tostring)
 

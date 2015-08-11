@@ -44,7 +44,7 @@ if you are upgrading the package from previous version you should to republish t
 composer update
 
 ````sh
-php  artisan vendor:publish --provider="Proengsoft\JsValidation\JsValidationServiceProvider" --tag="public" --force
+php artisan vendor:publish --provider="Proengsoft\JsValidation\JsValidationServiceProvider" --tag="public" --force
 ````
 
 

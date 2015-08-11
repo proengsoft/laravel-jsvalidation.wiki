@@ -27,7 +27,7 @@ This view is responsive to generate
  
 ###### form_selector 
 
-The `form_selector` parameter specifies the default jQuery selector used to find the form element to validate. 
+The `form_selector` parameter specifies the default [jQuery selector](https://api.jquery.com/category/selectors/) used to find the form element to validate. 
 
 By default, *form* is selected, so
 the validations will be applied to all forms present in HTML page

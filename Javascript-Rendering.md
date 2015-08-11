@@ -49,8 +49,7 @@ You can look the `resources/views/vendor/jsvalidation/bootstrap.php` for referen
                 label
                         .closest('.form-group').removeClass('has-error'); // set success class to the control group
             },
-            rules: <?php echo json_encode($validator['rules']); ?> ,
-            messages: <?php echo json_encode($validator['messages']) ?>
+            rules: <?php echo json_encode($validator['rules']); ?> 
         })
     })
 </script>

@@ -31,8 +31,8 @@
 
 ### [JsValidator Reference](JsValidator-Reference)
 
-* [`selector()`](JsValidator-Class#selectorselector) 
-* [`view()`](JsValidator-Class#viewview)  
-* [`render()`](JsValidator-Class#renderview-selector) 
-* [`Arrayable interface`](JsValidator-Class#arrayable-interface) 
-* [`__toString()`](JsValidator-Class#__tostring) 
+* [`selector()`](JsValidator-Reference#selectorselector) 
+* [`view()`](JsValidator-Reference#viewview)  
+* [`render()`](JsValidator-Reference#renderview-selector) 
+* [`Arrayable interface`](JsValidator-Reference#arrayable-interface) 
+* [`__toString()`](JsValidator-Reference#__tostring) 

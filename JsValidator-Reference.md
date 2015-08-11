@@ -47,7 +47,42 @@ Specifies the  [jQuery selector](https://api.jquery.com/category/selectors/) to 
     {!! $validator->selector('#my-morm-id') !!}
 ```
 
+
 ------
+
+#### view($view)
+
+Specifies the view used to render Javascript Validations
+
+##### Arguments
+ 
+* `$view` ([lluminate\Contracts\View\View](http://laravel.com/api/5.0/Illuminate/Contracts/View/View.html)|string|null)
+[View](http://laravel.com/docs/5.0/views) used to render the Javascript initialization code.
+ *Optional*, view definned in [[Configuration]] will be used by default.
+ 
+
+##### Return
+
+* `JsValidator`. instance to be rendered. 
+
+##### Example
+
+*Controller*
+```php
+    $validator = JsValidator::make(['name' => 'required|min:5']);
+    // ...
+    return view('my-form-view', ['validator'=>$validator]);
+```
+*View*
+```html
+    <form>
+        <input name="name" />
+    </form>
+    {!! $validator->view('my-form-view') !!}
+```
+
+------
+
 #### render($view, $selector)
 
 
@@ -107,4 +142,3 @@ When this class is converted to *string* is called `render` method with default 
          return $this->render();
     }
 ```
-

@@ -17,7 +17,7 @@ You can call the [JsValidator::formRequest()](https://github.com/proengsoft/lara
  {!! JsValidator::formRequest('App\Http\Request\MyFormRequest'); !!}
 ```
 
-You can get mor information how to use [FormRequests](http://laravel.com/docs/5.1/validation#form-request-validation) to create Javascript validations
+You can get more information how to use [FormRequests](http://laravel.com/docs/5.1/validation#form-request-validation) to create Javascript validations
 
 - [Form Request] (Form-Request)
 - [JsValidator::formRequest() reference](https://github.com/proengsoft/laravel-jsvalidation/wiki/Facade#jsvalidatorformrequest)
@@ -46,6 +46,28 @@ You can get bor information of how to use Laravel rules to generate Javascript v
 - [JsValidator::make() reference](https://github.com/proengsoft/laravel-jsvalidation/wiki/Facade#jsvalidatormake)
 - [Controller Validation Example](Controller Validation Example)
 
+#### Validating multiple forms
+
+You can validate multiple forms specifying the [jQuery seletor](https://api.jquery.com/category/selectors/) where validations will be applied
+
+```php
+$validatorUserForm = JsValidation::make(['username'=>'required']);
+$validatorSearchForm = JsValidation::make(['search'=>'min:3']);
+```
+
+and render the object in  your view. The javascript code will be generated using the configured template.
+
+```html
+ <!-- Scripts -->
+ <script src="//cdnjs.cloudflare.com/ajax/libs/jquery/2.1.3/jquery.min.js"></script>
+ <script src="//cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.1/js/bootstrap.min.js"></script>
+
+ <!-- Laravel Javascript Validation -->
+ <script type="text/javascript" src="{{ asset('vendor/jsvalidation/js/jsvalidation.js', '#my-form')}}"></script>
+ {!! $validatorUserForm->selector('#user-form') !!}
+ {!! $validatorSearchForm ->selector('#search-form') !!}
+```
+You can get more information in [JsValidator render reference](JsValidator-Reference#selectorselector)
 
 
 #### Disable Javascript validation for certain fields
@@ -59,4 +81,3 @@ $rules=array(
 );
 ```
 In this example the field `phone` wont be validated with Javascript
-

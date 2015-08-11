@@ -10,7 +10,8 @@ $ phpunit
 #### Continuous Integration
 The code is continuously reviewed by different Continuous Integration Services
 
-| Service     | Results      |
+|Service      |Results      |
 |-------------|--------------|
 | [Travis CI](https://travis-ci.org/proengsoft/laravel-jsvalidation) | [![Build Status](https://travis-ci.org/proengsoft/laravel-jsvalidation.svg?branch=master)](https://travis-ci.org/proengsoft/laravel-jsvalidation) |
+| [scrutinizer](https://scrutinizer-ci.com/g/proengsoft/laravel-jsvalidation/) | [![Scrutinizer Code Quality](https://scrutinizer-ci.com/g/proengsoft/laravel-jsvalidation/badges/quality-score.png?b=master)](https://scrutinizer-ci.com/g/proengsoft/laravel-jsvalidation/?branch=master) [![Code Coverage](https://scrutinizer-ci.com/g/proengsoft/laravel-jsvalidation/badges/coverage.png?b=master)](https://scrutinizer-ci.com/g/proengsoft/laravel-jsvalidation/?branch=master) [![Build Status](https://scrutinizer-ci.com/g/proengsoft/laravel-jsvalidation/badges/build.png?b=master)](https://scrutinizer-ci.com/g/proengsoft/laravel-jsvalidation/build-status/master) |
 

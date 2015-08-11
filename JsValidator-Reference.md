@@ -15,6 +15,39 @@ To customize the view refer to [[Javascript Rendering]] and [JQuery Validation P
 
 -----
 
+#### selector($selector)
+
+Specifies the  [jQuery selector](https://api.jquery.com/category/selectors/) to define the form to validate
+
+
+##### Arguments
+ 
+* `$selector` (string|null)
+[JQuery Selector](https://api.jquery.com/category/selectors/) used to select the form to be validated.
+ *Optional*, selector defined in [[Configuration]] will be used by default.
+ 
+
+##### Return
+
+* `JsValidator`. instance to be rendered. 
+
+##### Example
+
+*Controller*
+```php
+    $validator = JsValidator::make(['name' => 'required|min:5']);
+    // ...
+    return view('my-form-view', ['validator'=>$validator]);
+```
+*View*
+```html
+    <form>
+        <input name="name" />
+    </form>
+    {!! $validator->selector('#my-morm-id') !!}
+```
+
+------
 #### render($view, $selector)
 
 

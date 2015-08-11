@@ -5,7 +5,7 @@ This package uses [Jquery Validation Plugin][] to validate forms and show error 
 This JQuery plugin is initialized when 
    `JsValidator` instance is converted to String or `render` method is called. 
      
-A View is used to render de Javascript initialization code. By default used view is defined in the [config file](Configuration) but
+A View is used to render the Javascript initialization code. By default used view is defined in the [config file](Configuration) but
 you can choose dynamically the View used to initialize the Javascript using `view` method.
 
 ```php

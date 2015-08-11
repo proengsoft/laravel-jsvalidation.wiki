@@ -2,6 +2,7 @@
 
 - [About](Home)
 - [Installation](Installation)
+  - [Upgrade] (Installation#upgrade-from-previous-versions)
 - [Configuration](Configuration)
   - [Settings](Settings)
   - [Javascript Rendering](Javascript-Rendering)

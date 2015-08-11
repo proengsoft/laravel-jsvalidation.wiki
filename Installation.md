@@ -42,3 +42,14 @@ Also you need to publish configuration file, assets and view by running the foll
 ```sh
 $ php artisan vendor:publish
 ```
+
+### Upgrade from previous versions
+
+if you are upgrading the package from previous version you should to republish the Javascript assets after
+composer update
+
+````sh
+php  artisan vendor:publish --provider="Proengsoft\JsValidation\JsValidationServiceProvider" --tag="public" --force
+````
+
+

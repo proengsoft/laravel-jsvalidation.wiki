@@ -1,3 +1,3 @@
 - [Proengsoft](http://www.proengsoft.com/)
 - [@torrentalle] (https://github.com/torrentalle)
-- [All Contributors](../../contributors)
+- [All Contributors](https://github.com/proengsoft/laravel-jsvalidation/contributors)

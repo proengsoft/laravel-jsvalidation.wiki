@@ -30,7 +30,9 @@
 ---
 
 ### [JsValidator Reference](JsValidator-Reference)
- 
+
+* [`selector()`](JsValidator-Class#selectorselector) 
+* [`view()`](JsValidator-Class#viewview)  
+* [`render()`](JsValidator-Class#renderview-selector) 
 * [`Arrayable interface`](JsValidator-Class#arrayable-interface) 
-* [`render()`](JsValidator-Class#renderview) 
 * [`__toString()`](JsValidator-Class#__tostring) 

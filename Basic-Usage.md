@@ -72,7 +72,7 @@ You can get more information in [JsValidator render reference](JsValidator-Refer
 
 #### Disable Javascript validation for certain fields
 
-Is possible disabe javascript validation for certain fields. To do that you have to add `no_js_validation` to fields rules.
+Is possible disable javascript validation for certain fields. To do that you have to add `no_js_validation` to fields rules.
 
 ```php
 $rules=array(

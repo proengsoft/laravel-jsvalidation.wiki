@@ -15,7 +15,7 @@ bower update
 gulp
 ```
 
-This will generate 'public/js/jsvalidation.js' file with assets files mixed.
+This will generate `public/js/jsvalidation.js` file with assets files mixed.
 
 #### Pull Requests
 

@@ -7,20 +7,11 @@ The mainly use of this object is to provide the converted rules and messages to 
  
 To customize the view refer to [[Javascript Rendering]] and [JQuery Validation Plugin][] documentation.
 
-* [`Arrayable interface`](#arrayable-interface)
+* [`public function selector()`](#selector)
+* [`public function view()`](#view)
 * [`public function render()`](#renderview)
+* [`Arrayable interface`](#arrayable-interface)
 * [`public function __toString()`](#__tostring)
-
-
------
-
-#### Arrayable interface
-
-This class implements [Illuminate\Contracts\Support\Arrayable][] interface tho provide validation data to view. This keys are provided:
-
-* `selector` [JQuery selector][] to find the form to validate.
-* `rules` [JQuery Validation Plugin] rules to validate the form
-* `messages` Messages displayed when validation fails.  
 
 -----
 
@@ -62,6 +53,16 @@ Render the specified view with validator data
 ```
 
 ------
+
+#### Arrayable interface
+
+This class implements [Illuminate\Contracts\Support\Arrayable][] interface tho provide validation data to view. This keys are provided:
+
+* `selector` [JQuery selector][] to find the form to validate.
+* `rules` [JQuery Validation Plugin] rules to validate the form
+* `messages` Messages displayed when validation fails.  
+
+-----
 
 #### __toString()
 

@@ -6,7 +6,8 @@
 To install this package add `proengsoft/laravel-jsvalidation:~1.1` in your composer.json. You should  add as well, this command 
 
 ```
-php artisan vendor:publish --provider="Proengsoft\JsValidation\JsValidationServiceProvider" --tag=public --force```
+php artisan vendor:publish --provider="Proengsoft\JsValidation\JsValidationServiceProvider" --tag=public --force
+```
 
 in the  *post-update-cmd scripts* section to ensure that the Javascript assets are updated.
 

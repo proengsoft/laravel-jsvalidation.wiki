@@ -55,7 +55,7 @@ To configure Laravel, simply edit `/config/app.php` file and add the `JsValidati
 
 #### Publish assets
 
-Also you need to publish configuration file, javascript assets and views by running the following Artisan commands.
+Also you need to publish configuration file, Javascript assets and views by running the following Artisan commands.
 
 ```sh
 $ php artisan vendor:publish
@@ -63,11 +63,14 @@ $ php artisan vendor:publish
 
 ### Upgrade from previous versions
 
-If you are upgrading the package from previous version you should to republish the Javascript assets after
-composer update
+If you are upgrading the package from previous version you should ensure that the published Javascripts versions match with the vendor files.
+
+Republish the Javascript assets aftercomposer update
 
 ````sh
 php artisan vendor:publish --provider="Proengsoft\JsValidation\JsValidationServiceProvider" --tag="public" --force
 ````
+
+and make sure that your `composer.json` file is configured according this guide.
 
 

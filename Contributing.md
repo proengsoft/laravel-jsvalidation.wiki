@@ -3,6 +3,8 @@
 Contributions are **welcome**. We accept contributions via Pull Requests on [Github](https://github.com/proengsoft/laravel-jsvalidation).
 
 #### Building Javascript files
+The javascript source code is located in `assets/js` folder and mixed with his dependencies in the file `public/js/jsvalidation.js`. To make contributions **don't modify the file `public/js/jsvalidation.js`**. Make the changes in the `assets/js/*.js` files and compile the code with [Laravel Elixir][].
+
 
 All Javascript dependencies are managed with [Bower](http://bower.io/). They are mixed and minimized in a `public/js` folder using [Laravel Elixir][].
 

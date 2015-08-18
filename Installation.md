@@ -4,7 +4,7 @@
 You can install this package via composer. 
 Require `proengsoft/laravel-jsvalidation` in composer.json.
 
-```
+```php
 {
     "require": {
         "laravel/framework": "5.1.*",

@@ -31,5 +31,5 @@ You can validate forms automatically referencing it to your defined validations.
 
 [Custom Validation Rules][] also are validated with Ajax.
 
-This package is **incompatible** with Custom Validation Classes (like [Intervention/validation](https://github.com/Intervention/validation)). In next release this issue will be resolver
+This package is **incompatible** with Class Based Custom Validators (like [Intervention/validation](https://github.com/Intervention/validation)). In next release this issue will be resolver
 

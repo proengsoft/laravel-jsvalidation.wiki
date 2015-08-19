@@ -65,11 +65,12 @@ $ php artisan vendor:publish
 
 If you are upgrading the package from previous version you should ensure that the published Javascripts versions match with the vendor files.
 
-Republish the Javascript assets aftercomposer update
+Republish the Javascript assets after composer update
 
 ````sh
-php artisan vendor:publish --provider="Proengsoft\JsValidation\JsValidationServiceProvider" --tag="public" --force
+php artisan vendor:publish --provider="Proengsoft\JsValidation\JsValidationServiceProvider" --force --force
 ````
+This command will **overwrite** settings and package view
 
 and make sure that your `composer.json` file is configured according this guide.
 

@@ -19,7 +19,7 @@ You can call the [JsValidator::formRequest()](https://github.com/proengsoft/lara
 
 You can get more information how to use [FormRequests](http://laravel.com/docs/5.1/validation#form-request-validation) to create Javascript validations
 
-- [Form Request] (Form-Request)
+- [Form Request] (Form Request)
 - [JsValidator::formRequest() reference](https://github.com/proengsoft/laravel-jsvalidation/wiki/Facade#jsvalidatorformrequest)
 - [FormRequest Example](FormRequest Validation Example)
 

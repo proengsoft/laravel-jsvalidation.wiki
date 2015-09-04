@@ -42,7 +42,7 @@ and render the object in  your view. The javascript code will be generated using
  {!! $validator !!}
 ```
 You can get bor information of how to use Laravel rules to generate Javascript validations:
-- [Using Laravel Rules](Rules)
+- [Using Controller validation](Controller-validation)
 - [JsValidator::make() reference](https://github.com/proengsoft/laravel-jsvalidation/wiki/Facade#jsvalidatormake)
 - [Controller Validation Example](Controller Validation Example)
 

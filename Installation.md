@@ -3,7 +3,7 @@
 
 #### Update composer.json
 
-To install this package add `proengsoft/laravel-jsvalidation:~1.1` in your composer.json  You should upated  *post-update-cmd scripts* section to ensure that the Javascript assets are updated.
+To install this package add `proengsoft/laravel-jsvalidation:~1.1` in your composer.json  You should upate  *post-update-cmd scripts* section to ensure that the Javascript assets are updated.
 
 ```php
 {

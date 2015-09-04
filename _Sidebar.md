@@ -10,7 +10,7 @@
 - [Basic Usage](Basic-Usage)
   - [FormRequest validation](Form-Requests)
   - [Controller validation](Controller-validation)
-- [Validation Examples](Validating-Examples)
+- [Examples](Validating-Examples)
   - [Controller Example](Controller-Validation-Example)
   - [FormRequest Example](FormRequest-Validation-Example)
 - [Testing](Testing)

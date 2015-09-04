@@ -14,7 +14,7 @@ You can call the [JsValidator::formRequest()](https://github.com/proengsoft/lara
 
  <!-- Laravel Javascript Validation -->
  <script type="text/javascript" src="{{ asset('vendor/jsvalidation/js/jsvalidation.js', '#my-form')}}"></script>
- {!! JsValidator::formRequest('App\Http\Request\MyFormRequest'); !!}
+ {!! JsValidator::formRequest('App\Http\Requests\MyFormRequest'); !!}
 ```
 
 You can get more information how to use [FormRequests](http://laravel.com/docs/5.1/validation#form-request-validation) to create Javascript validations

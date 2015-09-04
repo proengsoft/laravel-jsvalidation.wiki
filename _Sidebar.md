@@ -9,7 +9,7 @@
   - [Dependencies](Dependencies)
 - [Basic Usage](Basic-Usage)
   - [FormRequest validation](Form-Requests)
-  - [Controller validation](Rules)
+  - [Controller validation](Controller-validation)
 - [Validation Examples](Validating-Examples)
   - [Controller Example](Controller-Validation-Example)
   - [FormRequest Example](FormRequest-Validation-Example)

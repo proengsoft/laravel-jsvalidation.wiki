@@ -2,7 +2,7 @@
 [Bootstrap]:http://getbootstrap.com/
 [Jquery Validation Plugin]: http://jqueryvalidation.org/
 [JQuery]: http://jquery.com/
-The package uses [Jquery Validation Plugin] bundled into [jsvalidation.js](https://github.com/proengsoft/laravel-jsvalidation/blob/master/public/js/jsvalidation.js) to perform Laravel Validations , so you must include  include it your views after jquery.
+The package uses [Jquery Validation Plugin] bundled into [jsvalidation.js](https://github.com/proengsoft/laravel-jsvalidation/blob/master/public/js/jsvalidation.js) to perform Laravel Validations. You must include  include it your views after jQuery.
  
 ```html
  <!-- Scripts -->
@@ -13,7 +13,7 @@ The package uses [Jquery Validation Plugin] bundled into [jsvalidation.js](https
  <script type="text/javascript" src="{{ asset('vendor/jsvalidation/js/jsvalidation.js')}}"></script>
 ```
 
-**The package works out of box with default settings if you are using [Bootstrap][]**. If it isn't your case, you can modify the package settings and views.
+**The package works out of box with default settings if you are using [Bootstrap][]**. If it isn't your case, you should modify the package view and settings.
 
 - [Settings](Settings)
 - [Javascript Rendering](Javascript-Rendering)

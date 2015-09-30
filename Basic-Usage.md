@@ -46,6 +46,30 @@ You can get bor information of how to use Laravel rules to generate Javascript v
 - [JsValidator::make() reference](https://github.com/proengsoft/laravel-jsvalidation/wiki/Facade#jsvalidatormake)
 - [Controller Validation Example](Controller Validation Example)
 
+#### Create Javascript validations using Validator instance
+You can create Javascript validations using existing Laravel [Validator](http://laravel.com/api/5.1/Illuminate/Validation/Validator.html) instance
+
+```php
+$validator = Validator::make(['name_field'=>'required']);
+$jsValidator = JsValidation::validator($validator)
+```
+
+and render the object in  your view. The javascript code will be generated using the configured template.
+
+```html
+ <!-- Scripts -->
+ <script src="//cdnjs.cloudflare.com/ajax/libs/jquery/2.1.3/jquery.min.js"></script>
+ <script src="//cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.1/js/bootstrap.min.js"></script>
+
+ <!-- Laravel Javascript Validation -->
+ <script type="text/javascript" src="{{ asset('vendor/jsvalidation/js/jsvalidation.js', '#my-form')}}"></script>
+ {!! $jsValidator !!}
+```
+You can get bor information of how to use Laravel rules to generate Javascript validations:
+- [Using Controller validation](Controller-validation)
+- [JsValidator::make() reference](https://github.com/proengsoft/laravel-jsvalidation/wiki/Facade#jsvalidatormake)
+- [Controller Validation Example](Controller Validation Example)
+
 #### Validating multiple forms
 
 You can validate multiple forms specifying the [jQuery seletor](https://api.jquery.com/category/selectors/) where validations will be applied

@@ -15,6 +15,13 @@ You can customize some options modifying the `config/jsvalidation.php` file
      * By default, the validations are applied to all forms.
      */
     'form_selector' => 'form',
+
+    /*
+     * Enable or disable Ajax validations of Database and custom rules.
+     * By default Unique, ActiveURL, Exists and custom validations are validated via AJAX
+     */
+    'disable_remote_validation' => false,
+
 ```
 ##### Parameters
 

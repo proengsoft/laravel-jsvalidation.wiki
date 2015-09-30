@@ -39,3 +39,7 @@ The `form_selector` parameter specifies the default [jQuery selector](https://ap
 By default, *form* is selected, so
 the validations will be applied to all forms present in HTML page
  
+###### disable_remote_validation
+
+The `disable_remote_validation` parameter allows disable Ajax validations from Unique, ActiveURL, Exists and custom validations rules
+   

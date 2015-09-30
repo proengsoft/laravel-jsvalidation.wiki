@@ -35,7 +35,7 @@ To configure Laravel, simply edit `/config/app.php` file and add the `JsValidati
 ```php
     'providers' => array(
         ...
-        'Proengsoft\JsValidation\JsValidationServiceProvider',
+        Proengsoft\JsValidation\JsValidationServiceProvider::class,
     ),
 ```
 
@@ -43,7 +43,7 @@ To configure Laravel, simply edit `/config/app.php` file and add the `JsValidati
 ```php
     'alias' => array(
         ...
-        'JsValidator' => 'Proengsoft\JsValidation\Facades\JsValidatorFacade',
+        'JsValidator' => Proengsoft\JsValidation\Facades\JsValidatorFacade::class,
     ),
 ```
 

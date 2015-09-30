@@ -1,7 +1,7 @@
 - [Create Javascript validations using Laravel Form Request](#Create Javascript validations using Laravel Form Request)
 - [Create Javascript validations using rules](#Create Javascript validations using rules)
 - [Create Javascript validations using Validator instance](#Create Javascript validations using Validator instance)
-- [Validating multiple forms](#Validating multiple forms)
+- [Validating multiple forms](####Validating multiple forms)
 - [Disable Javascript validation for certain fields](#Disable Javascript validation for certain fields)
 
 

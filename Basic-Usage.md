@@ -103,7 +103,7 @@ You can get more information in [JsValidator render reference](JsValidator-Refer
 
 #### Disable Javascript validation for certain fields
 
-Is possible disable javascript validation for certain fields. To do that you have to add `no_js_validation` to fields rules.
+Is possible disable javascript validation for certain fields. To do that you have to add `no_js_validation` to fields rules. In this example the field `phone` wont be validated with Javascript
 
 ```php
 $rules=array(
@@ -111,4 +111,12 @@ $rules=array(
      'phone' => 'numeric|no_js_validation'
 );
 ```
-In this example the field `phone` wont be validated with Javascript
+You can also disable Ajax validations. to do that modify `config/jsvalidation.php` file
+
+```php
+    /*
+     * Enable or disable Ajax validations of Database and custom rules.
+     * By default Unique, ActiveURL, Exists and custom validations are validated via AJAX
+     */
+    'disable_remote_validation' => true,
+```

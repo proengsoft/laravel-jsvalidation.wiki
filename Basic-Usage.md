@@ -65,7 +65,7 @@ and render the object in  your view. The javascript code will be generated using
  <!-- Laravel Javascript Validation -->
  <script type="text/javascript" src="{{ asset('vendor/jsvalidation/js/jsvalidation.js', '#my-form')}}"></script>
  {!! $validatorUserForm->selector('#user-form') !!}
- {!! $validatorSearchForm ->selector('#search-form') !!}
+ {!! $validatorSearchForm->selector('#search-form') !!}
 ```
 You can get more information in [JsValidator render reference](JsValidator-Reference#selectorselector)
 

@@ -30,7 +30,7 @@ You can create Javascript validations using [Laravel Validation Rules](http://la
 $validator = JsValidation::make(['name_field'=>'required']);
 ```
 
-and render the object in  your view. The javascript code will be generated using the configured template.
+and render the object in  your view. 
 
 ```html
  <!-- Scripts -->
@@ -54,7 +54,7 @@ $validator = Validator::make(['name_field'=>'required']);
 $jsValidator = JsValidation::validator($validator)
 ```
 
-and render the object in  your view. The javascript code will be generated using the configured template.
+and render the object in  your view.
 
 ```html
  <!-- Scripts -->

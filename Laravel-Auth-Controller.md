@@ -1,4 +1,4 @@
-To use JsValidation with Laravel 5's default Auth override **getLogin** and **getRegister** methods
+To use JsValidation with [Laravel 5's default Auth Controller](https://github.com/laravel/laravel/blob/master/app/Http/Controllers/Auth/AuthController.php) override **getLogin** and **getRegister** methods
 
 ```php
 <?php

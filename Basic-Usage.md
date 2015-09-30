@@ -1,8 +1,8 @@
-- [Create Javascript validations using Laravel Form Request](#Create Javascript validations using Laravel Form Request)
-- [Create Javascript validations using rules](#Create Javascript validations using rules)
-- [Create Javascript validations using Validator instance](#Create Javascript validations using Validator instance)
-- [Validating multiple forms](####Validating multiple forms)
-- [Disable Javascript validation for certain fields](#Disable Javascript validation for certain fields)
+- [Create Javascript validations using Laravel Form Request](#create-javascript-validations-using-laravel-form-request)
+- [Create Javascript validations using rules](#create-javascript-validations-using-rules)
+- [Create Javascript validations using Validator instance](#Create-javascript-validations-using-validator-instance)
+- [Validating multiple forms](#validating-multiple-forms)
+- [Disable Javascript validation for certain fields](#disable-javascript-validation-for-certain-fields)
 
 
 Laravel Javascript Validation ships with a simple, convenient facility for configuring rules error messages via the [JsValidator Facade](https://github.com/proengsoft/laravel-jsvalidation/wiki/Facade).

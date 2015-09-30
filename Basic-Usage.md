@@ -67,7 +67,7 @@ and render the object in  your view.
 ```
 You can get bor information of how to use Laravel rules to generate Javascript validations:
 - [Using Controller validation](Controller-validation)
-- [JsValidator::make() reference](https://github.com/proengsoft/laravel-jsvalidation/wiki/Facade#jsvalidatormake)
+- [JsValidator::validator() reference](https://github.com/proengsoft/laravel-jsvalidation/wiki/Facade#jsvalidatorvalidator)
 - [Controller Validation Example](Controller Validation Example)
 
 #### Validating multiple forms

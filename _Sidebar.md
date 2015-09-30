@@ -11,6 +11,7 @@
   - [FormRequest validation](Form-Requests)
   - [Controller validation](Controller-validation)
 - [Examples](Validating-Examples)
+  - [Laravel Auth Controller](Laravel-Auth-Controller)
   - [Controller Example](Controller-Validation-Example)
   - [FormRequest Example](FormRequest-Validation-Example)
 - [Testing](Testing)

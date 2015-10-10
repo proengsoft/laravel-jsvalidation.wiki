@@ -34,7 +34,7 @@ You can get more information how to use [FormRequests](http://laravel.com/docs/5
 You can create Javascript validations using [Laravel Validation Rules](http://laravel.com/docs/5.1/validation#available-validation-rules) syntax 
 
 ```php
-$validator = JsValidation::make(['name_field'=>'required']);
+$validator = JsValidator::make(['name_field'=>'required']);
 ```
 
 and render the object in  your view. 

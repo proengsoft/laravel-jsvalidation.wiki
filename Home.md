@@ -20,11 +20,13 @@ You can validate forms automatically referencing it to your defined validations.
 
 #### Feature overview
 
-- Automatic creation of Javascript validation based on your [Validation Rules][], [Messages][] or [FormRequest][].
+- Automatic creation of Javascript validation based on your [Validation Rules][] or [FormRequest][].
+- AJAX validation for [ActiveURL](http://laravel.com/docs/5.1/validation#rule-active-url), [Unique](http://laravel.com/docs/5.1/validation#rule-unique) and [Exists](http://laravel.com/docs/5.1/validation#rule-exists) Rules, [Custom Validation Rules][]
+- Support for other validation packages. 
+- Unobtrusive integration, you can use without Laravel Form Builder and no Javascript coding required.
 - The package uses [Jquery Validation Plugin](http://jqueryvalidation.org/)  bundled in provided script.
-- Unobtrusive integration, you can use independently of Laravel Form Builder. and no Javascript coding required.
 - Uses Laravel Localization to translate messages.
-- Can be configured in controllers or views.
+
 
 #### Supported Rules
 **All Laravel [Validation Rules][] are supported**. [ActiveURL](http://laravel.com/docs/5.1/validation#rule-active-url), [Unique](http://laravel.com/docs/5.1/validation#rule-unique) and [Exists](http://laravel.com/docs/5.1/validation#rule-exists) rules are validated automatically via AJAX

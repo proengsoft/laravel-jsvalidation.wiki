@@ -71,4 +71,6 @@ Call [JsValidator](https://github.com/proengsoft/laravel-jsvalidation/wiki/Facad
 {!! JsValidator::formRequest('App\Http\Requests\MyFormRequest') !!}
 
 ```
+#### Documentation
 
+To get more info refer to [Project Wiki](https://github.com/proengsoft/laravel-jsvalidation/wiki/Home)

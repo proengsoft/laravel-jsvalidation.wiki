@@ -30,9 +30,7 @@ You can validate forms automatically referencing it to your defined validations.
 
 #### Supported Rules
 
-**All Laravel [Validation Rules][] are supported**.
-
-Almost are validated in client-side using Javascript. but in some cases, the validation should to be done in server-side via AJAX:
+**All Laravel [Validation Rules][] are supported**. Almost are validated in client-side using Javascript, but in some cases, the validation should to be done in server-side via AJAX:
  - [ActiveURL](http://laravel.com/docs/5.1/validation#rule-active-url)
  - [Unique](http://laravel.com/docs/5.1/validation#rule-unique)
  - [Exists](http://laravel.com/docs/5.1/validation#rule-exists) rules are validated automatically via AJAX

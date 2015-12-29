@@ -13,7 +13,7 @@
 [Validation Rules]: http://laravel.com/docs/5.1/validation#available-validation-rules
 [Custom Validation Rules]: http://laravel.com/docs/5.1/validation#custom-validation-rules
 
-This package allows to reuse your Laravel [Validation Rules][], [Messages][], [FormRequest][] and [Validators][] to validate forms transparently in client side without need to write any Javascript code or use HTML Builder Class. 
+**Laravel Javascript Validation** package allows to reuse your Laravel [Validation Rules][], [Messages][], [FormRequest][] and [Validators][] to validate forms automatically in client side without need to write any Javascript code or use HTML Builder Class. 
 
 You can validate forms automatically referencing it to your defined validations. The messages are loaded from your  validations and translated according your Localization preferences.
   

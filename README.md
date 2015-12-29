@@ -61,11 +61,9 @@ Follow the [Installation Guide](https://github.com/proengsoft/laravel-jsvalidati
 Call [JsValidator](https://github.com/proengsoft/laravel-jsvalidation/wiki/Facade) Facade in your view to validate any [FormRequest](https://laravel.com/docs/master/validation)
  
 ```html
-<form>
- <!--
-   ... My form stuff ...
-  -->
-<form>
+ <form>
+    <!-- ... My form stuff ... -->
+ <form>
  <!-- Javascript Requirements -->
  <script src="//cdnjs.cloudflare.com/ajax/libs/jquery/2.1.3/jquery.min.js"></script>
  <script src="//cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.1/js/bootstrap.min.js"></script>

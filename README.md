@@ -13,6 +13,17 @@
 [Validation Rules]: http://laravel.com/docs/5.1/validation#available-validation-rules
 [Custom Validation Rules]: http://laravel.com/docs/5.1/validation#custom-validation-rules
 
+[JQueryValidation]: http://jqueryvalidation.org/
+[FormRequest]: http://laravel.com/docs/5.1/validation#form-request-validation
+[Validators]: http://laravel.com/docs/5.1/validation#form-request-validation
+[Validation Rules]: http://laravel.com/docs/5.1/validation#available-validation-rules
+[Custom Validations]: http://laravel.com/docs/5.1/validation#custom-validation-rules
+[Messages]: http://laravel.com/docs/5.1/validation#error-messages-and-views
+[Laravel Localization]: http://laravel.com/docs/5.1/localization 
+[Validation]: http://laravel.com/docs/5.1/validation 
+[Validation Rules]: http://laravel.com/docs/5.1/validation#available-validation-rules
+[Custom Validation Rules]: http://laravel.com/docs/5.1/validation#custom-validation-rules
+
 **Laravel Javascript Validation** package allows to reuse your Laravel [Validation Rules][], [Messages][], [FormRequest][] and [Validators][] to validate forms automatically in client side without need to write any Javascript code or use HTML Builder Class. 
 
 You can validate forms automatically referencing it to your defined validations. The messages are loaded from your  validations and translated according your Localization preferences.
@@ -44,4 +55,18 @@ Almost are validated in client-side using Javascript, but in some cases, the val
 The easiest way to create Javascript validations is using [Laravel Form Request Validation](http://laravel.com/docs/5.1/validation#form-request-validation).
 
 ###### Installation
-Install the package using composer. Follow the [Installation Guide](https://github.com/proengsoft/laravel-jsvalidation/wiki/Installation)
+Follow the [Installation Guide](https://github.com/proengsoft/laravel-jsvalidation/wiki/Installation) to install the package. **The default config shlould work out-of-box**
+
+###### Using
+Call [JsValidator](https://github.com/proengsoft/laravel-jsvalidation/wiki/Facade) Facade in your view to validate any [FormRequest](https://laravel.com/docs/master/validation)
+ 
+```html
+ <!-- Scripts -->
+ <script src="//cdnjs.cloudflare.com/ajax/libs/jquery/2.1.3/jquery.min.js"></script>
+ <script src="//cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.1/js/bootstrap.min.js"></script>
+
+ <!-- Laravel Javascript Validation -->
+ <script type="text/javascript" src="{{ asset('vendor/jsvalidation/js/jsvalidation.js')}}"></script>
+{!! JsValidator::formRequest('App\Http\Requests\MyFormRequest') !!}
+```
+

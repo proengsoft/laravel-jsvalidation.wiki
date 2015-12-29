@@ -54,10 +54,10 @@ Almost are validated in client-side using Javascript, but in some cases, the val
 #### Getting started
 The easiest way to create Javascript validations is using [Laravel Form Request Validation](http://laravel.com/docs/5.1/validation#form-request-validation).
 
-###### Installation
+##### Installation
 Follow the [Installation Guide](https://github.com/proengsoft/laravel-jsvalidation/wiki/Installation) to install the package. **The default config shlould work out-of-box**
 
-###### Using
+##### Validating Form Request
 Call [JsValidator](https://github.com/proengsoft/laravel-jsvalidation/wiki/Facade) Facade in your view to validate any [FormRequest](https://laravel.com/docs/master/validation)
  
 ```html

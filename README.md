@@ -79,3 +79,13 @@ Call [JsValidator](https://github.com/proengsoft/laravel-jsvalidation/wiki/Facad
 
 **To get more info refer to [Project Wiki](https://github.com/proengsoft/laravel-jsvalidation/wiki/Home)**
 
+
+
+#### Known issues
+- DateFormat rule don't support timezone format 
+- Extra fields in remote rules are not supported. Issue #88
+
+#### License
+
+The MIT License (MIT). Please see [License File](LICENSE.md) for more information.
+

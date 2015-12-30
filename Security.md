@@ -1,1 +1,1 @@
-If you discover any security related issues, please email a.moreno@proengsoft.com instead of using the issue tracker.
+If you discover any security related issues, please email albert@memorylimit.net instead of using the issue tracker.

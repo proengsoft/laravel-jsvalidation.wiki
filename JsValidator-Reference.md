@@ -119,7 +119,42 @@ Render the specified view with validator data
     </form>
     {!! $validator->render('my-custom-javascript-view', '#my-morm-id') !!}
 ```
+-----
 
+#### ignore($selector)
+By default hidden fields are not validated. You can override this behaviour with this method
+specifyings the  [jQuery selector](https://api.jquery.com/category/selectors/) from elements to be to ignored when validating, simply filtering them out. See [jQuery Validation Reference](http://jqueryvalidation.org/validate/#ignore) to get more information.
+
+##### Arguments
+ 
+* `$selector` (string)
+[JQuery Selector](https://api.jquery.com/category/selectors/) used to select the elements to ignore.
+ 
+
+##### Return
+
+* `JsValidator`. instance to be rendered. 
+
+##### Example
+
+*Controller*
+```php
+    $validator = JsValidator::make(['name' => 'required|min:5']);
+    $validator->ignore('.no-validate');
+    // ...
+    return view('my-form-view', ['validator'=>$validator]);
+```
+*View*
+```html
+    <form>
+        <!-- This field will be ignored in validation -->
+        <input name="name" class="no-validate" />
+    </form>
+    {!! $validator->selector('#my-morm-id') !!}
+```
+
+
+------
 ------
 
 #### Arrayable interface

@@ -36,5 +36,6 @@
 * [`selector()`](JsValidator-Reference#selectorselector) 
 * [`view()`](JsValidator-Reference#viewview)  
 * [`render()`](JsValidator-Reference#renderview-selector) 
+* [`ignore()`](JsValidator-Reference#ignoreselector)
 * [`Arrayable interface`](JsValidator-Reference#arrayable-interface) 
 * [`__toString()`](JsValidator-Reference#__tostring) 

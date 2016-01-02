@@ -128,7 +128,7 @@ This class implements [Illuminate\Contracts\Support\Arrayable][] interface tho p
 
 * `selector` [JQuery selector][] to find the form to validate.
 * `rules` [JQuery Validation Plugin] rules to validate the form
-* `messages` Messages displayed when validation fails.  
+* `messages` *(deprecated)* Always empty.  
 
 -----
 

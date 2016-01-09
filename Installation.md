@@ -7,7 +7,7 @@ To install this package add `proengsoft/laravel-jsvalidation:~1.1` in your compo
 ```php
 {
     "require": {
-        "laravel/framework": "5.1.*",
+        "laravel/framework": "5.2.*",
         ...
         "proengsoft/laravel-jsvalidation": "~1.1"
     },

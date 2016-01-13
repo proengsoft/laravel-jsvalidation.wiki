@@ -1,4 +1,22 @@
-##### Fatal Error `__toString() must not throw an exception` in view rendering
+#### Re-validation take place after every keystroke
+After an initial validation, if a field has an error, any further editing of the field will fire a re-validation after every keypress.
+
+This is the default behaviour of  [jQuery Validation Plugin](http://jqueryvalidation.org/). You can disable [**onkeyup**](http://jqueryvalidation.org/validate/#onkeyup) event in jsvalidation view 
+
+**resources/views/vendor/jsvalidation/bootstrap.php**. 
+
+``` html
+<script>
+    jQuery(document).ready(function(){
+        $("<?php echo $validator['selector']; ?>").validate({
+            errorElement: 'span',
+            errorClass: 'help-block error-help-block',
+            onkeyup: false,
+
+
+```
+
+#### Fatal Error `__toString() must not throw an exception` in view rendering
 
 Some times Fatal Error `Method \Proengsoft\JsValidation\Javascript\JavascriptValidator::__toString()` can occur when view is rendered using [__toString()](https://github.com/proengsoft/laravel-jsvalidation/wiki/JsValidator-Reference#__tostring) magic method.
 
@@ -15,9 +33,9 @@ To debug your code you can use [render()](https://github.com/proengsoft/laravel-
 JsValidator::formRequest('App\Http\Requests\FontUploadRequest')->render()
 ```
 
-***
 
-##### Some Javascript Validations doesn't work as expected after update
+
+#### Some Javascript Validations doesn't work as expected after update
 
 Configure your `composer.json`file according [Insallation guide](https://github.com/proengsoft/laravel-jsvalidation/wiki/Installation).
 

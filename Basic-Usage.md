@@ -58,7 +58,7 @@ You can create Javascript validations using existing Laravel [Validator](http://
 
 ```php
 $validator = Validator::make(['name_field'=>'required']);
-$jsValidator = JsValidation::validator($validator)
+$jsValidator = JsValidator::validator($validator)
 ```
 
 and render the object in  your view.
@@ -82,8 +82,8 @@ You can get bor information of how to use Laravel rules to generate Javascript v
 You can validate multiple forms specifying the [jQuery seletor](https://api.jquery.com/category/selectors/) where validations will be applied
 
 ```php
-$validatorUserForm = JsValidation::make(['username'=>'required']);
-$validatorSearchForm = JsValidation::make(['search'=>'min:3']);
+$validatorUserForm = JsValidator::make(['username'=>'required']);
+$validatorSearchForm = JsValidator::make(['search'=>'min:3']);
 ```
 
 and render the object in  your view. The javascript code will be generated using the configured template.

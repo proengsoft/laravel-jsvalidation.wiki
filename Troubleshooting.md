@@ -14,3 +14,15 @@ To debug your code you can use [render()](https://github.com/proengsoft/laravel-
 ```php
 JsValidator::formRequest('App\Http\Requests\FontUploadRequest')->render()
 ```
+
+***
+
+##### Some Javascript Validations doesn't work as expected after update
+
+Configure your `composer.json`file according [Insallation guide](https://github.com/proengsoft/laravel-jsvalidation/wiki/Installation).
+
+Publish the javascript assets provided with the package.
+
+```bash
+php artisan vendor:publish --provider="Proengsoft\JsValidation\JsValidationServiceProvider" --force
+```

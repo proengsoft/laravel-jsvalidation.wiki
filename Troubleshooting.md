@@ -1,11 +1,16 @@
-##### __toString() must not throw an exception
+##### Fatal Error `__toString() must not throw an exception` in view rendering
+
+Some times Fatal Error `Method \Proengsoft\JsValidation\Javascript\JavascriptValidator::__toString()` can occur when view is rendered using [__toString()](https://github.com/proengsoft/laravel-jsvalidation/wiki/JsValidator-Reference#__tostring) magic method.
 
 ```html
 <script type="text/javascript" src="{{ asset('vendor/jsvalidation/js/jsvalidation.js')}}"></script>
 {!! JsValidator::formRequest('App\Http\Requests\FontUploadRequest') !!}
 ```
 
-I get the error 
-```
-Method \Proengsoft\JsValidation\Javascript\JavascriptValidator::__toString() must not throw an exception
+This happen when occurs any Exception, because [You cannot throw an exception from within a __toString() method. Doing so will result in a fatal error.] (http://php.net/manual/en/language.oop5.magic.php#object.tostring).
+
+To debug your code you can use [render()](https://github.com/proengsoft/laravel-jsvalidation/wiki/JsValidator-Reference#renderview-selector) method tho generate Javascript Validations. In this case the exceptions are thrown as usual.
+
+```php
+JsValidator::formRequest('App\Http\Requests\FontUploadRequest')->render()
 ```

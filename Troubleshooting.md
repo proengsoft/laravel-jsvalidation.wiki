@@ -3,7 +3,7 @@ After an initial validation, if a field has an error, any further editing of the
 
 This is the default behaviour of  [jQuery Validation Plugin](http://jqueryvalidation.org/). You can disable [**onkeyup**](http://jqueryvalidation.org/validate/#onkeyup) event in jsvalidation view 
 
-**resources/views/vendor/jsvalidation/bootstrap.php**. 
+*resources/views/vendor/jsvalidation/bootstrap.php* 
 
 ``` html
 <script>

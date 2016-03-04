@@ -92,7 +92,7 @@ Creates JsValidator instance based on Validator instance.
 
 
 ```php
-JsValidator::validator()(\Illuminate\Contracts\Validation\Validator $validator, null $selector)
+JsValidator::validator(\Illuminate\Contracts\Validation\Validator $validator, null $selector)
 ```
 
 

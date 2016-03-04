@@ -35,16 +35,22 @@ Specifies the  [jQuery selector](https://api.jquery.com/category/selectors/) to 
 
 *Controller*
 ```php
-    $validator = JsValidator::make(['name' => 'required|min:5']);
+    $validator1 = JsValidator::make(['search' => 'min:3']);
+    $validator2 = JsValidator::make(['name' => 'required']);
     // ...
-    return view('my-form-view', ['validator'=>$validator]);
+    return view('my-form-view', compact('validator1', 'validator2'));
 ```
 *View*
 ```html
-    <form>
+    <form id="form-search">
+        <input name="search" />
+    </form>
+    <form id="form-post">
         <input name="name" />
     </form>
-    {!! $validator->selector('#my-morm-id') !!}
+    {!! $validator1->selector('#form-search') !!}
+    {!! $validator2->selector('#form-post') !!}
+
 ```
 
 

@@ -1,6 +1,6 @@
 To use JsValidation with [Laravel 5's default Auth Controller](https://github.com/laravel/laravel/blob/master/app/Http/Controllers/Auth/AuthController.php) override **getLogin** and **getRegister** methods
 
-In Laravel 5.2 you need to change the name of the function getLogin on showLoginForm
+In Laravel 5.2 you need to change the name of the function **getLogin** on **showLoginForm**
 
 ```php
 <?php

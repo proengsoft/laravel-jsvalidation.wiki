@@ -9,13 +9,13 @@ Class and rule syntax are the same that [Laravel Validation][] class implements.
         'email' => 'required|email|unique:users'
       ],
       [
-        'name' => 'validation.my_custom_lang_message'
-        'password.required' => ':attribute can't be empty'
-        'password.min' => ':attribute should has at least :min chars'
+        'name' => 'validation.my_custom_lang_message',
+        'password.required' => ':attribute can\'t be empty',
+        'password.min' => ':attribute should has at least :min chars',
       ],
       [
         'name' => 'Username',
-        'password=> 'Password'
+        'password' => 'Password'
         'email' => 'E-Mail'
        ],
        '#myform'

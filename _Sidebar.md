@@ -1,5 +1,18 @@
 ### Table of Contents
 
+- [About](Home)
+- [Installation](Installation)
+- [Configuration](Configuration)
+  - [Settings](Settings)
+  - [Javascript Rendering](Javascript-Rendering)
+  - [Dependencies](Dependencies)
+- [Basic Usage](Basic-Usage)
+  - [FormRequest validation](Form-Requests)
+  - [Controller validation](Controller-validation)
+- [Examples](Validating-Examples)
+  - [Laravel Auth Controller](Laravel-Auth-Controller)
+  - [Controller Example](Controller-Validation-Example)
+  - [FormRequest Example](FormRequest-Validation-Example)
 - [Testing](Testing)
 - [Contributing] (Contributing)
 - [Changelog] (https://github.com/proengsoft/laravel-jsvalidation/blob/master/CHANGELOG.md)

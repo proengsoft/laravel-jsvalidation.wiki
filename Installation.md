@@ -51,7 +51,7 @@ To configure Laravel, simply edit `/config/app.php` file and add the `JsValidati
 Also you need to publish configuration file, Javascript assets and views by running the following Artisan commands.
 
 ```sh
-$ php artisan vendor:publish
+$ php artisan vendor:publish --provider="Proengsoft\JsValidation\JsValidationServiceProvider"
 ```
 
 

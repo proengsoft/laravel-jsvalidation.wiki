@@ -88,7 +88,7 @@ $js = JsValidator::make($rules);
 $js->sometimes('reason', 'required|max:500');
 ```
 You can get more information of how to use Complex Conditional Validation
-- [Controller Validation Example](Controller Validation Example)
+- [Conditional Validation Example](Conditional-Validation-Example)
 
 #### Validating multiple forms
 

@@ -25,13 +25,13 @@ class PostController extends Controller {
      */
     public function edit($post_id)
     {
-        $v = JsValidator::make($this->validationRules);
-        $v->sometimes('reason', 'required|max:500')
+        $jsValidator = JsValidator::make($this->validationRules);
+        $jsValidator->sometimes('reason', 'required|max:500');
 
         $post = Post::find($post_id);
     
         return view('edit_post')->with([
-            'validator' => $validator,
+            'validator' => $jsValidator,
             'post' => $post
         ])    
    
@@ -61,36 +61,8 @@ class PostController extends Controller {
 
  ``` 
 
-In the view you simply should print the *validator* object passed to the view. **Remember** that this package depends of JQuery and
-you have to include before that *jsvalidation.js*
- 
-**edit_post.blade.php**
- ```html
- <div class="container">
-     <div class="row">
-         <div class="col-md-10 col-md-offset-1">
-             <form class="form-horizontal" role="form" method="POST" action="" id="my-form">
-                 <div class="form-group">
-                     <label class="col-md-4 control-label">Title</label>
-                     <div class="col-md-6">
-                         <input type="text" class="form-control" name="title">
-                     </div>
-                 </div>
-                 <div class="form-group">
-                     <label class="col-md-4 control-label">Body</label>
-                     <div class="col-md-6">
-                         <textarea name="body"></textarea>
-                     </div>
-                 </div>
-             </form>
-         </div>
-     </div>
- </div>
- <!-- Scripts -->
- <script src="//cdnjs.cloudflare.com/ajax/libs/jquery/2.1.3/jquery.min.js"></script>
- <script src="//cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.1/js/bootstrap.min.js"></script>
- 
- <!-- Laravel Javascript Validation -->
- <script type="text/javascript" src="{{ asset('vendor/jsvalidation/js/jsvalidation.js', '#my-form')}}"></script>
- {!! $validator !!}
- ```
+To enable conditional validations, in the controller you need to specify the *attribute* adn *rules* to validate conditionally. This rules will be validated using Ajax
+
+``` 
+        $jsValidator->sometimes('reason', 'required|max:500');
+```

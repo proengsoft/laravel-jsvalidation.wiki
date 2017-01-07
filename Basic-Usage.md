@@ -78,6 +78,11 @@ You can get bor information of how to use Laravel rules to generate Javascript v
 - [JsValidator::validator() reference](https://github.com/proengsoft/laravel-jsvalidation/wiki/Facade#jsvalidatorvalidator)
 - [Controller Validation Example](Controller Validation Example)
 
+#### Complex Conditional Validation
+For [Contitionally addiding rules](https://laravel.com/docs/5.3/validation#conditionally-adding-rules) you must indicate to JsValidation object witch attribute and rules will be validated conditionally. This rules will be validated using AJAX.
+
+
+
 #### Validating multiple forms
 
 You can validate multiple forms specifying the [jQuery seletor](https://api.jquery.com/category/selectors/) where validations will be applied

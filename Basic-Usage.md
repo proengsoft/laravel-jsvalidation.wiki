@@ -10,7 +10,7 @@ Laravel Javascript Validation ships with a simple, convenient facility for confi
 
 When `JsValidator` instance is printed in a view, the Javascript code needed to validate your form is rendered to the page. 
 
-#### Create Javascript validations using Laravel Form Request
+### Create Javascript validations using Laravel Form Request
 The easiest way to create Javascript validations is using [Laravel Form Request Validation](http://laravel.com/docs/5.1/validation#form-request-validation).
 
 You can call the [JsValidator::formRequest()](https://github.com/proengsoft/laravel-jsvalidation/wiki/Facade#jsvalidatorformrequest) from your view passing your *FormRequest* to be validated. The javascript code will be generated using the configured template.
@@ -31,7 +31,7 @@ You can get more information how to use [FormRequests](http://laravel.com/docs/5
 - [JsValidator::formRequest() reference](https://github.com/proengsoft/laravel-jsvalidation/wiki/Facade#jsvalidatorformrequest)
 - [FormRequest Example](FormRequest Validation Example)
 
-#### Create Javascript validations using rules
+### Create Javascript validations using rules
 You can create Javascript validations using [Laravel Validation Rules](http://laravel.com/docs/5.1/validation#available-validation-rules) syntax 
 
 ```php
@@ -54,7 +54,7 @@ You can get more information of how to use Laravel rules to generate Javascript 
 - [JsValidator::make() reference](https://github.com/proengsoft/laravel-jsvalidation/wiki/Facade#jsvalidatormake)
 - [Controller Validation Example](Controller Validation Example)
 
-#### Create Javascript validations using Validator instance
+### Create Javascript validations using Validator instance
 You can create Javascript validations using existing Laravel [Validator](http://laravel.com/api/5.1/Illuminate/Validation/Validator.html) instance
 
 ```php
@@ -78,7 +78,7 @@ You can get more information of how to use Laravel rules to generate Javascript 
 - [JsValidator::validator() reference](https://github.com/proengsoft/laravel-jsvalidation/wiki/Facade#jsvalidatorvalidator)
 - [Controller Validation Example](Controller Validation Example)
 
-#### Complex Conditional Validation
+### Complex Conditional Validation
 
 For [Contitionally addiding rules](https://laravel.com/docs/5.3/validation#conditionally-adding-rules) you must indicate to JsValidation object witch `attribute` and `rules` will be validated conditionally. The $callback function is not
 needed because is evaluated using AJAX.
@@ -90,7 +90,7 @@ $js->sometimes('reason', 'required|max:500');
 You can get more information of how to use Complex Conditional Validation
 - [Conditional Validation Example](Conditional-Validation-Example)
 
-#### Validating multiple forms
+### Validating multiple forms
 
 You can validate multiple forms specifying the [jQuery seletor](https://api.jquery.com/category/selectors/) where validations will be applied
 
@@ -114,7 +114,7 @@ and render the object in  your view. The javascript code will be generated using
 You can get more information in [JsValidator render reference](JsValidator-Reference#selectorselector)
 
 
-#### Disable Javascript validation for certain fields
+### Disable Javascript validation for certain fields
 
 Is possible disable javascript validation for certain fields. To do that you have to add `no_js_validation` to fields rules. In this example the field `phone` wont be validated with Javascript
 

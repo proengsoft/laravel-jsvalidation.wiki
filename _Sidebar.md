@@ -13,6 +13,7 @@
   - [Laravel Auth Controller](Laravel-Auth-Controller)
   - [Controller Example](Controller-Validation-Example)
   - [FormRequest Example](FormRequest-Validation-Example)
+  - [Conditional Validation Example](Conditional-Validation-Example)
 - [Testing](Testing)
 - [Contributing] (Contributing)
 - [Changelog] (https://github.com/proengsoft/laravel-jsvalidation/blob/master/CHANGELOG.md)

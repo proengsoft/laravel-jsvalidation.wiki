@@ -80,27 +80,14 @@ You can get bor information of how to use Laravel rules to generate Javascript v
 
 #### Complex Conditional Validation
 
-For [Contitionally addiding rules](https://laravel.com/docs/5.3/validation#conditionally-adding-rules) you must indicate to JsValidation object witch attribute and rules will be validated conditionally. This rules will be validated using AJAX.
+For [Contitionally addiding rules](https://laravel.com/docs/5.3/validation#conditionally-adding-rules) you must indicate to JsValidation object witch `attribute` and `rules` will be validated conditionally. The $callback function is not
+needed because is evaluated using AJAX.
 
 ```php
-$v = Validator::make($data, [
-    'email' => 'required|email',
-    'games' => 'required|numeric',
-])
-
-$v->sometimes('reason', 'required|max:500', function ($input) {
-    return $input->games >= 100;
-});
+$js = JsValidator::make($rules);
+$js->sometimes('reason', 'required|max:500');
 ```
 
-
-```php
-$js = JsValidator::make($data, [
-    'email' => 'required|email',
-    'games' => 'required|numeric',
-])
-$v->sometimes('reason', 'required|max:500'
-```
 
 #### Validating multiple forms
 

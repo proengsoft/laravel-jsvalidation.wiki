@@ -49,7 +49,7 @@ and render the object in  your view.
  <script type="text/javascript" src="{{ asset('vendor/jsvalidation/js/jsvalidation.js', '#my-form')}}"></script>
  {!! $validator !!}
 ```
-You can get bor information of how to use Laravel rules to generate Javascript validations:
+You can get more information of how to use Laravel rules to generate Javascript validations:
 - [Using Controller validation](Controller-validation)
 - [JsValidator::make() reference](https://github.com/proengsoft/laravel-jsvalidation/wiki/Facade#jsvalidatormake)
 - [Controller Validation Example](Controller Validation Example)
@@ -73,7 +73,7 @@ and render the object in  your view.
  <script type="text/javascript" src="{{ asset('vendor/jsvalidation/js/jsvalidation.js', '#my-form')}}"></script>
  {!! $jsValidator !!}
 ```
-You can get bor information of how to use Laravel rules to generate Javascript validations:
+You can get more information of how to use Laravel rules to generate Javascript validations:
 - [Using Controller validation](Controller-validation)
 - [JsValidator::validator() reference](https://github.com/proengsoft/laravel-jsvalidation/wiki/Facade#jsvalidatorvalidator)
 - [Controller Validation Example](Controller Validation Example)
@@ -87,7 +87,8 @@ needed because is evaluated using AJAX.
 $js = JsValidator::make($rules);
 $js->sometimes('reason', 'required|max:500');
 ```
-
+You can get more information of how to use Complex Conditional Validation
+- [Controller Validation Example](Controller Validation Example)
 
 #### Validating multiple forms
 

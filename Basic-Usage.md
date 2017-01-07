@@ -5,7 +5,7 @@
 - [Disable Javascript validation for certain fields](#disable-javascript-validation-for-certain-fields)
 
 
-Laravel Javascript Validation ships with a simple, convenient facility for configuring rules error messages via the [JsValidator Facade](https://github.com/proengsoft/laravel-jsvalidation/wiki/Facade).
+Laravel Javascript Validation ships with a simple, convenient facility for configuring rules, messages and attributes via the [JsValidator Facade](https://github.com/proengsoft/laravel-jsvalidation/wiki/Facade).
 
 When `JsValidator` instance is printed in a view, the Javascript code needed to validate your form is rendered to the page. 
 

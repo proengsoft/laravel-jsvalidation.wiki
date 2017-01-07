@@ -63,6 +63,6 @@ class PostController extends Controller {
 
 To enable conditional validations, in the controller you need to specify the *attribute* adn *rules* to validate conditionally. This rules will be validated using Ajax
 
-``` 
-        $jsValidator->sometimes('reason', 'required|max:500');
+```php
+$jsValidator->sometimes('reason', 'required|max:500');
 ```

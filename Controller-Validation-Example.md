@@ -44,7 +44,7 @@ class PostController extends Controller {
      */
     public function store(Request $request)
     {
-        $v = Validator::make($request->all(), $this->validationRules]);
+        $v = Validator::make($request->all(), $this->validationRules);
     
         if ($v->fails())
         {

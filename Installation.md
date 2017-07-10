@@ -2,14 +2,16 @@
 
 #### Modify composer.json
 
-To install this package add `proengsoft/laravel-jsvalidation:~1.1` in your composer.json  You should upate  *post-update-cmd scripts* section to ensure that the Javascript assets are updated.
+##### Laravel 5.3 and older
+
+To install this package add `proengsoft/laravel-jsvalidation:^1.5` in your `composer.json`. You should change *post-update-cmd scripts* section to ensure that the Javascript assets are updated.
 
 ```php
 {
     "require": {
         "laravel/framework": "5.2.*",
         ...
-        "proengsoft/laravel-jsvalidation": "~1.1"
+        "proengsoft/laravel-jsvalidation": "^1.5"
     },
     ...
     "scripts": {
@@ -26,6 +28,31 @@ Run `composer update` command to install the package.
 $ composer update
 ```
 
+##### Laravel 5.4 and newer
+
+To install this package add `proengsoft/laravel-jsvalidation:^2.0` in your `composer.json`. You should change *post-update-cmd scripts* section to ensure that the Javascript assets are updated.
+
+```php
+{
+    "require": {
+        "laravel/framework": "5.4.*",
+        ...
+        "proengsoft/laravel-jsvalidation": "^2.0"
+    },
+    ...
+    "scripts": {
+        "post-update-cmd": [
+            ....
+            "php artisan vendor:publish --provider=\"Proengsoft\\JsValidation\\JsValidationServiceProvider\" --tag=public --force"
+        ],
+    },
+}
+```
+Run `composer update` command to install the package.
+
+```sh
+$ composer update
+```
 
 #### Configure Laravel
 
@@ -53,6 +80,3 @@ Also you need to publish configuration file, Javascript assets and views by runn
 ```sh
 $ php artisan vendor:publish --provider="Proengsoft\JsValidation\JsValidationServiceProvider"
 ```
-
-
-

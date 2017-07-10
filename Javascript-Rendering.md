@@ -1,4 +1,3 @@
-
 [Jquery Validation Plugin]: http://jqueryvalidation.org/
 This package uses [Jquery Validation Plugin][] to validate forms and show error messages. 
 

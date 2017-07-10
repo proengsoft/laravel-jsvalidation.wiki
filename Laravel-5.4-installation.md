@@ -31,17 +31,17 @@ $ composer update
 To configure Laravel, simply edit `/config/app.php` file and add the `JsValidationServiceProvider` and `JsValidator`alias as below:
 
 ```php
-    'providers' => array(
+    'providers' => [
         ...
         Proengsoft\JsValidation\JsValidationServiceProvider::class,
-    ),
+    ],
 ```
 
 ```php
-    'alias' => array(
+    'alias' => [
         ...
         'JsValidator' => Proengsoft\JsValidation\Facades\JsValidatorFacade::class,
-    ),
+    ],
 ```
 
 #### Publish assets

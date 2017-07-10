@@ -23,8 +23,8 @@ class PostController extends Controller
      * Show the edit form for blog post.
      * We create a JsValidator instance based on shared validation rules.
      *
-     * @param  string  $post_id
-     * @return Response
+     * @param  string|int  $post_id
+     * @return \Illuminate\Http\Response
      */
     public function edit($post_id)
     {
@@ -40,8 +40,8 @@ class PostController extends Controller
     /**
      * Store the incoming blog post.
      *
-     * @param  Request  $request
-     * @return Response
+     * @param  \Illuminate\Http\Request  $request
+     * @return \Illuminate\Http\Response
      */
     public function store(Request $request)
     {

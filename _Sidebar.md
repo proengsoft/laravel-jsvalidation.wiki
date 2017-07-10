@@ -2,6 +2,8 @@
 
 - [About](Home)
 - [Installation](Installation)
+  - [Laravel 5.3 and older](Laravel-5.3-installation)
+  - [Laravel 5.4](Laravel-5.4-installation)
 - [Configuration](Configuration)
   - [Settings](Settings)
   - [Javascript Rendering](Javascript-Rendering)

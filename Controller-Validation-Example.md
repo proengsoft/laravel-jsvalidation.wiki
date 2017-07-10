@@ -7,6 +7,7 @@ This is a basic example of how to reuse your validation rules in the controller 
 namespace App\Http\Controllers;
 
 use JsValidator;
+use Illuminate\Http\Request;
 
 class PostController extends Controller
 {

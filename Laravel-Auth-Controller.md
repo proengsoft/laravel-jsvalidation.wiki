@@ -69,7 +69,6 @@ class AuthController extends Controller
         ]);
     }
 
-
     /*
     |--------------------------------------------------------------------------
     | JsValidation integration
@@ -110,8 +109,5 @@ class AuthController extends Controller
         );
         return view('auth.register', ['validator'=>$validator]);
     }
-
-
 }
-
 ```

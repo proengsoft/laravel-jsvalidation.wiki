@@ -48,7 +48,7 @@ class PostController extends Controller
     {
         $validation = Validator::make($request->all(), $this->validationRules);
     
-        if (validation->fails()) {
+        if ($validation->fails()) {
             return redirect()->back()->withErrors($validation->errors());
         }
     

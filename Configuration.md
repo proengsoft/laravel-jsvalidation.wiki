@@ -2,7 +2,7 @@
 [Bootstrap]:http://getbootstrap.com/
 [Jquery Validation Plugin]: http://jqueryvalidation.org/
 [JQuery]: http://jquery.com/
-The package uses [Jquery Validation Plugin] bundled into [jsvalidation.js](https://github.com/proengsoft/laravel-jsvalidation/blob/master/public/js/jsvalidation.js) to perform Laravel Validations. You must include  include it your views after jQuery.
+The package uses [Jquery Validation Plugin] bundled into [jsvalidation.js](https://github.com/proengsoft/laravel-jsvalidation/blob/master/public/js/jsvalidation.js) to perform Laravel Validations. You must include it in your views after jQuery.
  
 ```html
  <!-- Scripts -->

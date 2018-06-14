@@ -4,9 +4,11 @@
 
 | Laravel Version | Package Version |
 | --------------- | --------------- |
+| `5.6`           | `>2.2.0`        |
+| `5.5`           | `>2.1.0`        |
 | `5.4`           | `2.x`           |
 | `5.3`           | `1.x`           |
-| `5.2`          | `1.x`           |
+| `5.2`           | `1.x`           |
 | `5.1`           | `1.x`           |
 | `5.0`           | `1.x`           |
 
@@ -15,3 +17,4 @@
 - [Laravel 5.3 and older](Laravel-5.3-installation)
 - [Laravel 5.4 and older](Laravel-5.4-installation)
 - [Laravel 5.5 and older](Laravel-5.5-installation)
+- [Laravel 5.6 and older](Laravel-5.6-installation)

@@ -14,7 +14,7 @@
 
 #### Instructions
 
-- [Laravel 5.3 and older](Laravel-5.3-installation)
-- [Laravel 5.4 and older](Laravel-5.4-installation)
-- [Laravel 5.5 and older](Laravel-5.5-installation)
 - [Laravel 5.6 and older](Laravel-5.6-installation)
+- [Laravel 5.5 and older](Laravel-5.5-installation)
+- [Laravel 5.4 and older](Laravel-5.4-installation)
+- [Laravel 5.3 and older](Laravel-5.3-installation)

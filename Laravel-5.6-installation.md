@@ -26,24 +26,6 @@ Run `composer update` command to install the package.
 $ composer update
 ```
 
-#### Configure Laravel
-
-To configure Laravel, simply edit `/config/app.php` file and add the `JsValidationServiceProvider` and `JsValidator`alias as below:
-
-```php
-    'providers' => [
-        ...
-        Proengsoft\JsValidation\JsValidationServiceProvider::class,
-    ],
-```
-
-```php
-    'alias' => [
-        ...
-        'JsValidator' => Proengsoft\JsValidation\Facades\JsValidatorFacade::class,
-    ],
-```
-
 #### Publish assets
 
 Also you need to publish configuration file, Javascript assets and views by running the following Artisan commands.

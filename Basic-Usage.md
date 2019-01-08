@@ -46,8 +46,8 @@ and render the object in  your view.
  <script src="//cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.1/js/bootstrap.min.js"></script>
 
  <!-- Laravel Javascript Validation -->
- <script type="text/javascript" src="{{ asset('vendor/jsvalidation/js/jsvalidation.js', '#my-form')}}"></script>
- {!! $validator !!}
+ <script type="text/javascript" src="{{ asset('vendor/jsvalidation/js/jsvalidation.js')}}"></script>
+ {!! $validator->selector('#my-form') !!}
 ```
 You can get more information of how to use Laravel rules to generate Javascript validations:
 - [Using Controller validation](Controller-validation)
@@ -70,8 +70,8 @@ and render the object in  your view.
  <script src="//cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.1/js/bootstrap.min.js"></script>
 
  <!-- Laravel Javascript Validation -->
- <script type="text/javascript" src="{{ asset('vendor/jsvalidation/js/jsvalidation.js', '#my-form')}}"></script>
- {!! $jsValidator !!}
+ <script type="text/javascript" src="{{ asset('vendor/jsvalidation/js/jsvalidation.js')}}"></script>
+ {!! $jsValidator->selector('#my-form') !!}
 ```
 You can get more information of how to use Laravel rules to generate Javascript validations:
 - [Using Controller validation](Controller-validation)
@@ -107,7 +107,7 @@ and render the object in  your view. The javascript code will be generated using
  <script src="//cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.1/js/bootstrap.min.js"></script>
 
  <!-- Laravel Javascript Validation -->
- <script type="text/javascript" src="{{ asset('vendor/jsvalidation/js/jsvalidation.js', '#my-form')}}"></script>
+ <script type="text/javascript" src="{{ asset('vendor/jsvalidation/js/jsvalidation.js')}}"></script>
  {!! $validatorUserForm->selector('#user-form') !!}
  {!! $validatorSearchForm->selector('#search-form') !!}
 ```

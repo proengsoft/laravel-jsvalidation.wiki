@@ -1,1 +1,1 @@
-Demo for this library available at [https://api.vrkansagara.in/](https://api.vrkansagara.in/)
+Demo for this library available at [https://vrkansagara.in/](https://vrkansagara.in/)

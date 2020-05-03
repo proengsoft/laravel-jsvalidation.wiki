@@ -2,7 +2,7 @@
 
 ## Require dependency
 ```sh
-$ composer require proengsoft/laravel-jsvalidation:
+$ composer require proengsoft/laravel-jsvalidation
 ```
 
 ## Publish assets

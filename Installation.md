@@ -17,7 +17,7 @@
 | `5.0`           | `1.x`           |
 
 #### Instructions
-
+- [Laravel 7](Laravel-7.x-installation)
 - [Laravel 6](Laravel-6-installation)
 - [Laravel 5.6 and older](Laravel-5.6-installation)
 - [Laravel 5.5 and older](Laravel-5.5-installation)

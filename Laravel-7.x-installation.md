@@ -31,8 +31,4 @@ and add these files to `.gitignore` to prevent them being tracked
 /public/vendor/
 ```
 
-After that Laravel project preparation You can use thet package like this:
-```
-<script type="text/javascript" src="{{ asset('vendor/jsvalidation/js/jsvalidation.js') }}"></script>
-{!! JsValidator::formRequest('App\Http\Requests\StorePostRequest') !!}
-```
+After that Laravel project preparation You can use thet package like on this example: https://github.com/proengsoft/laravel-jsvalidation/wiki/FormRequest-Validation-Example

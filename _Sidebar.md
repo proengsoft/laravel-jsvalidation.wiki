@@ -2,6 +2,7 @@
 
 - [About](Home)
 - [Installation](Installation)
+  - [Laravel 7.x](Laravel-7.x-installation)
   - [Laravel 5.7 and above](Laravel-5.7-and-above-installation)
   - [Laravel 5.6 and older](Laravel-5.6-installation)
   - [Laravel 5.5 and older](Laravel-5.5-installation)

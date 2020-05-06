@@ -1,1 +1,0 @@
-Demo for this library available at [https://vrkansagara.in/](https://vrkansagara.in/)
